@@ -1,0 +1,5 @@
+# pip 约束文件：钉死与 depthflow 1.0.1 兼容的依赖版本
+# 用法: pip install -r requirements.txt -c pipeline/constraints.txt
+# 或单独安装 depthflow: pip install depthflow -c pipeline/constraints.txt
+imgui-bundle==1.1.0
+cyclopts<3

@@ -1,0 +1,102 @@
+# 《走进一张照片》
+
+> 2026 第十四届全国大学生数字媒体科技作品及创意竞赛 参赛作品（吴组 · 数媒）
+>
+> 一句话：一张先烈的老照片，修复、上色，镜头飞入 3D 化的照片世界，照片里的人用复原的声音开口，观众可以与"他"对话；镜头退回，照片合拢，留下他的原话。
+
+## 作品叙事（三幕）
+
+1. **入**：老照片（修复 → 上色）→ 镜头缓缓飞入 3D 化的照片世界（视差/3D 场景）；
+2. **醒**：照片里的场景"活"了——人物用复原的声音开口，观众可与"他"对话（RAG 智能体，语料全部出自文献记载，史实可溯源）；
+3. **归**：镜头退回，照片合拢，落幅一句他的原文。
+
+## 当前进度
+
+- ✅ **L1 视差管线已跑通**：照片 → Depth-Anything-V2 深度估计 → GPU 视差着色 → 相机运动视频
+  - 成品示例：`output/test_old_photo_fly-in.mp4`（1280×720，8s，v2 飞入+运动模糊）
+- ✅ **L1.5 修复/上色管线已跑通**（GFPGAN v1.4 人脸修复 + DDColor 上色，CUDA）：
+  `python pipeline/restore_photo.py <照片> --stage all` → `<名>_restored.jpg` → `<名>_color.jpg`
+  全链路成品：`output/test_old_photo_restored_color_fly-in.mp4`（1930 北平：修复→上色→3D 飞入）
+- ⬜ L2 单图→3D 高斯场景（Flash3D / AnySplat），关键照片"真·走进去"镜头
+- ⬜ 声音复原 + 对话智能体（GPT-SoVITS / CosyVoice2 + RAG）
+- ⬜ 数字人口播（老照片 + 音频驱动）
+
+## 目录结构
+
+```
+zhoujingzhaopian/
+├── README.md
+├── requirements.txt          # 锁定版本（cyclopts/imgui-bundle 已按兼容版本钉死）
+├── pipeline/
+│   ├── setup_env.sh          # 一键环境（Git Bash）
+│   ├── patch_depthflow.py    # depthflow 1.0.1 兼容补丁（幂等）
+│   ├── download_models.py    # 模型离线下载（镜像站直连，组装 HF 本地缓存）
+│   └── render_parallax.py    # L1 渲染驱动 + 自主设计相机运动
+├── assets/photos/            # 原始/修复后照片
+├── assets/music/             # 配乐（注意版权！）
+├── models/hf/                # 模型本地缓存（HF_HOME 指向这里，离线运行）
+├── output/                   # 渲染成品
+└── docs/                     # 策划书框架 / AI披露表 / 授权清单 / 8周排期
+```
+
+## 快速开始（Windows + Git Bash）
+
+```bash
+# 1) 环境（只需要一次）
+bash pipeline/setup_env.sh
+
+# 2) 从 Pexels 抓测试/配图素材（key 在 pipeline/pexels_api.key，勿外传）
+.venv/Scripts/python pipeline/fetch_photos.py "old town street china" -n 5
+#    下载记录（摄影师/来源页/日期）自动写入 assets/photos/pexels/manifest.json
+
+# 2b) 从 Wikimedia Commons 检索公有领域历史照片（正式素材路线，已验证）
+.venv/Scripts/python pipeline/fetch_commons.py "Mao Zedong 1936" -n 6
+#    只放行 PD/CC0/CC BY(-SA)，拒绝 NC/ND；授权元数据写入 assets/photos/commons/manifest.json
+
+# 3) 渲染一张照片的视差视频
+.venv/Scripts/python pipeline/render_parallax.py assets/photos/test_old_photo.jpg -m fly-in -t 6 -r 1280x720
+```
+
+选图经验（对视差效果影响最大）：**有纵深层次的街巷/廊道 > 正面平视的建筑立面**；人物当前景会有边缘拖影，正式镜头尽量避开或用 sway 小幅运动。
+
+渲染脚本会自动设置好的环境变量（如果手动跑 python，需要）：
+
+```
+HF_HOME=<项目>/models/hf   HF_HUB_OFFLINE=1   TRANSFORMERS_OFFLINE=1   TURBOPIPE=0
+```
+
+### 相机运动（pipeline/render_parallax.py 内自主实现）
+
+| 运动 | 用途 |
+|---|---|
+| `fly-in` | **主叙事镜头**（v2）：缓入-高速冲刺-缓出，zoom 深入 38%，带路径弧线 |
+| `push-out` | **结尾落幅**：从照片深处退回表面，照片"合拢" |
+| `sway` | 人像"呼吸感"轻摆（对话段人物开口时用） |
+| `circle` / `dolly` | 环绕 / 推轨变焦，转场与情绪镜头备用 |
+
+速度感配方（对齐参考片《星月夜》飞入）：`-t 8 --fps 60 --motion-blur 3`——
+高帧率渲染后帧混合降帧，快速段自动出现"速度线"，静止段模糊消失。
+选材口诀：**有引导线深入的照片（路/巷/廊）> 正面平视图；人物别当最近的前景。**
+参考片分析存档：`assets/ref/vangogh_reference.mp4`（30s，AI 图生视频，详见 git 记录与答辩材料）。
+
+## 已知问题与补丁（pipeline/patch_depthflow.py 自动处理）
+
+depthflow 1.0.1 在本环境（Python 3.10 + 新版 cyclopts）下有两处不兼容：
+
+1. CLI 注册代码崩溃（`BrokenTyper` 缺 `version` 属性、`command()` 不支持 `result_action`）→ 补丁跳过其 CLI 注册，渲染全部走我们的 Python API 驱动；
+2. `int.to_bytes(8)` 需要 Python 3.11+ 的默认字节序 → 补丁显式传 `"big"`。
+
+依赖版本已钉死在 requirements.txt（`cyclopts<3`、`imgui-bundle==1.1.0` 避免 sdist 打包 bug）。**重装环境后必须重跑补丁脚本。**
+
+## 路线图（对齐竞赛评分）
+
+| 阶段 | 内容 | 主要得分点 |
+|---|---|---|
+| W1-W2 | L1 管线打磨 + 老照片修复/上色段 | 完成度 |
+| W3-W4 | 声音复原（方言捐赠音色微调）+ RAG 对话智能体 | 创新+技术 |
+| W5 | 数字人口播 + 对话段整合 | 创新+完成度 |
+| W6 | L2 关键镜头（单图 3D 场景） | 技术 |
+| W7 | 成片剪辑、配乐、字幕、AI 标识 | 展示 |
+| W8 | 答辩材料、AI 披露表、授权归档 | 规范 |
+
+详见 docs/8周排期.md、docs/策划书框架.md、docs/AI使用披露表.md、docs/授权要点清单.md。

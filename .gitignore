@@ -1,0 +1,18 @@
+# 本地密钥与生成物不入库
+.venv/
+.venv-voice/
+models/
+output/
+pipeline/pexels_api.key
+pipeline/llm_api.key
+__pycache__/
+*.pyc
+*.log
+
+# 权重与第三方克隆（setup_env.sh / download_models.py / download_voice_models.py 可重建）
+gfpgan/weights/
+third_party/
+
+# 参考/敏感素材：版权视频与站点 cookie 不入库
+assets/ref/
+assets/voice/

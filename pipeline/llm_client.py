@@ -31,9 +31,11 @@ NO_EVIDENCE_TEXT = "这段我答不准——史料里没有相关记载，建议
 
 
 def load_llm_config() -> dict | None:
+    """默认走智谱 GLM：glm-4-flash 对个人开发者免费（bigmodel.cn 注册即得 key）。
+    pipeline/llm_api.key 第 1 行 = key；第 2/3 行可覆盖 base_url / model（换其他厂商时用）。"""
     key = os.environ.get("LLM_API_KEY", "").strip()
-    base = os.environ.get("LLM_BASE_URL", "https://api.deepseek.com").strip()
-    model = os.environ.get("LLM_MODEL", "deepseek-chat").strip()
+    base = os.environ.get("LLM_BASE_URL", "https://open.bigmodel.cn/api/paas/v4").strip()
+    model = os.environ.get("LLM_MODEL", "glm-4-flash").strip()
     if not key and KEY_FILE.exists():
         lines = [l.strip() for l in KEY_FILE.read_text(encoding="utf-8").splitlines() if l.strip()]
         if lines:

@@ -40,6 +40,7 @@
 
 ## 四、运行环境
 
-- Windows 11 / Python 3.10.11 / RTX 4060 Laptop 8GB（视差渲染 OpenGL 着色器；修复/上色 CUDA 推理，torch 2.14.0+cu126）
-- 环境复现：`pipeline/setup_env.sh`；依赖锁定：`requirements.txt`
+- Windows 11 / Python 3.10.11 / RTX 4060 Laptop 8GB（视差渲染 OpenGL 着色器；修复/上色/语音 CUDA 推理，torch 2.14.0+cu126）
+- 环境复现：`pipeline/setup_env.sh`；依赖锁定：`requirements.txt`（主栈）+ `requirements-voice.txt`（声音栈）+ `constraints.txt`（depthflow 兼容钉版）
 - 架构说明：GFPGAN（pip 版 basicsr）与 DDColor（自带 vendored basicsr）的 basicsr 不兼容，`pipeline/restore_photo.py` 以子进程分阶段隔离运行（团队工程决策）
+- 第三方源码锚点（可复现）：CosyVoice @ `074ca6d`、GPT-SoVITS @ `48b1a01`、DDColor @ `2adb63f`；三个兼容补丁均为幂等脚本：`patch_depthflow.py` / `patch_basicsr.py` / `patch_cosyvoice.py`（torchaudio 2.11 移除本地音频解码后端的适配）

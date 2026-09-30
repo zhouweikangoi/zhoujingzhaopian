@@ -82,6 +82,25 @@ def _edge(sentences: list[str], tmpdir: Path) -> list[Path]:
     return sorted(tmpdir.glob("s*.mp3"))
 
 
+def _cosyvoice2(text: str, tmpdir: Path) -> list[Path]:
+    """跨 venv 子进程调用 CosyVoice2（.venv-voice），零样本克隆当前参考音色"""
+    ref = PROJECT / "assets" / "voice" / "ref_tmp.wav"  # 表演者录音就位后替换此文件
+    ref_text = ("大家好，这里是走进一张照片交互系统的语音合成测试，"
+                "今天我们验证零样本克隆链路是否可以正常工作。")  # 须与 ref 音频逐字一致
+    if not ref.exists():
+        raise RuntimeError("缺少参考音频 assets/voice/ref_tmp.wav")
+    out = tmpdir / "cosyvoice_full.wav"
+    subprocess.run([str(PROJECT / ".venv-voice" / "Scripts" / "python.exe"),
+                    str(PROJECT / "pipeline" / "voice_cosyvoice.py"),
+                    "--text", text, "--out", str(out),
+                    "--ref", str(ref), "--ref-text", ref_text],
+                   check=True, cwd=str(PROJECT),
+                   stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    if not out.exists() or out.stat().st_size < 1000:
+        raise RuntimeError("CosyVoice2 输出异常")
+    return [out]
+
+
 def _concat(files: list[Path], out_wav: Path) -> None:
     lst = out_wav.parent / (out_wav.stem + "_list.txt")
     lst.write_text("".join(f"file '{f.as_posix()}'\n" for f in files), encoding="utf-8")
@@ -108,8 +127,8 @@ def synthesize(text: str, out_path: str | Path, backend: str = "auto") -> tuple[
                 elif b == "edge":
                     files = _edge(sents, td)
                 elif b == "cosyvoice2":
-                    raise NotImplementedError(
-                        "CosyVoice2 后端待表演者录音就位后接入（docs/声源方案-表演型拟真.md）")
+                    # 主后端：零样本克隆当前参考音色；注意跨 venv 子进程含模型冷加载（约 1 分钟）
+                    files = _cosyvoice2(text, td)
                 else:
                     raise ValueError(f"未知后端 {b}")
                 _concat(files, out)

@@ -17,9 +17,11 @@
 - ✅ **L1.5 修复/上色管线已跑通**（GFPGAN v1.4 人脸修复 + DDColor 上色，CUDA）：
   `python pipeline/restore_photo.py <照片> --stage all` → `<名>_restored.jpg` → `<名>_color.jpg`
   全链路成品：`output/test_old_photo_restored_color_fly-in.mp4`（1930 北平：修复→上色→3D 飞入）
-- ⬜ L2 单图→3D 高斯场景（Flash3D / AnySplat），关键照片"真·走进去"镜头
-- ⬜ 声音复原 + 对话智能体（GPT-SoVITS / CosyVoice2 + RAG）
-- ⬜ 数字人口播（老照片 + 音频驱动）
+- ✅ **交互链已跑通**：Gradio 文字提问 → 文字+语音回答（RAG 检索 + LLM API/离线双模 + 拒答边界 + 出处脚注），`selftest.py` 一键自检（5/5）
+- ✅ **声音后端就绪**：CosyVoice2 零样本克隆（等表演者 10 秒参考句即可换声）→ GPT-SoVITS 微调（等完整表演录音）
+- ✅ **语料/素材合规线**：公开高置信史料为主线（馆方函降为可选加分）；Commons 抓取器带协议过滤
+- ⬜ 数字人口播（老照片 + 音频驱动，W5）
+- ⬜ L2 单图→3D 高斯场景（Flash3D / AnySplat，W6）
 
 ## 目录结构
 
@@ -53,7 +55,13 @@ bash pipeline/setup_env.sh
 .venv/Scripts/python pipeline/fetch_commons.py "Mao Zedong 1936" -n 6
 #    只放行 PD/CC0/CC BY(-SA)，拒绝 NC/ND；授权元数据写入 assets/photos/commons/manifest.json
 
-# 3) 渲染一张照片的视差视频
+# 3) LLM 配置（GLM-4-Flash 对个人免费）：open.bigmodel.cn 注册 → API Keys → 复制
+echo "你的key" > pipeline/llm_api.key    # 一行即可（GLM 地址与模型已内置默认）
+
+# 4) 一键自检（交互链三路径 + TTS，演示/答辩前必跑）
+.venv/Scripts/python pipeline/selftest.py
+
+# 5) 渲染一张照片的视差视频
 .venv/Scripts/python pipeline/render_parallax.py assets/photos/test_old_photo.jpg -m fly-in -t 6 -r 1280x720
 ```
 

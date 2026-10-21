@@ -16,3 +16,6 @@ third_party/
 # 参考/敏感素材：版权视频与站点 cookie 不入库
 assets/ref/
 assets/voice/
+
+# 实验临时目录（下划线前缀 = 一次性消融/对照产物，可随时重建）
+_e[0-9]*/

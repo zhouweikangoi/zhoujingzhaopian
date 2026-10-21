@@ -16,7 +16,14 @@
   - 成品示例：`output/test_old_photo_fly-in.mp4`（1280×720，8s，v2 飞入+运动模糊）
 - ✅ **L1.5 修复/上色管线已跑通**（GFPGAN v1.4 人脸修复 + DDColor 上色，CUDA）：
   `python pipeline/restore_photo.py <照片> --stage all` → `<名>_restored.jpg` → `<名>_color.jpg`
-  全链路成品：`output/test_old_photo_restored_color_fly-in.mp4`（1930 北平：修复→上色→3D 飞入）
+  - **默认即最优档 `--preset best`**（E048~E050 实测）：modelscope 权重 + 置信度门控 + 暗部补色 1.4
+    + 高光中性化（按高光面积自适应）+ 人脸语义约束 + 皮肤彩度补偿 1.8 + 修复混合 0.85
+  - 需要与历史结果严格对齐或做对照实验时用 `--preset none` 回到出厂裸跑（逐像素一致，零回归）
+  - 每个开关都能在预设档之上单独关闭：`--no-gate` / `--no-neutral-high` / `--no-face-parse`
+    / `--dark-boost 0`（三态语义：`None`=用预设值，显式值=用户优先）
+  - 相对上游原版（147 行 / 3 个参数）的实测收益：高亮区假色 −16~40%、暗部实色 +10~44%，
+    耗时 23.0s → 26.8s / 3 张（+17%）。详见 `docs/colorization-notes.md`
+  - 全链路成品：`output/test_old_photo_restored_color_fly-in.mp4`（1930 北平：修复→上色→3D 飞入）
 - ✅ **交互链已跑通**：Gradio 文字提问 → 文字+语音回答（RAG 检索 + LLM API/离线双模 + 拒答边界 + 出处脚注），`selftest.py` 一键自检（5/5）
 - ✅ **声音后端就绪**：CosyVoice2 零样本克隆（等表演者 10 秒参考句即可换声）→ GPT-SoVITS 微调（等完整表演录音）
 - ✅ **语料/素材合规线**：公开高置信史料为主线（馆方函降为可选加分）；Commons 抓取器带协议过滤

@@ -27,6 +27,12 @@
 - ✅ **交互链已跑通**：Gradio 文字提问 → 文字+语音回答（RAG 检索 + LLM API/离线双模 + 拒答边界 + 出处脚注），`selftest.py` 一键自检（5/5）
 - ✅ **声音后端就绪**：CosyVoice2 零样本克隆（等表演者 10 秒参考句即可换声）→ GPT-SoVITS 微调（等完整表演录音）
 - ✅ **语料/素材合规线**：公开高置信史料为主线（馆方函降为可选加分）；Commons 抓取器带协议过滤
+- ✅ **成片剪辑链已跑通**（W7）：`pipeline/make_film.py` 把各段产物剪成三幕成片
+  - 三幕结构：一·入（原照→修复→上色→飞入）· 二·醒（人物→提问→史料回答）· 三·归（退回→落幅）
+  - 字幕用 ASS 精确排版；「AI 合成」角标 + 片头统一声明 + 落幅 AI 标识（依 `docs/AI使用披露表.md` 第三节）
+  - 落幅卡含史料原话（宋体）+ 出处 + AI 拟真标识 + 声音表演者署名
+  - 幕间黑场转场、语音按幕定位（超长自动截断，不串到三幕）
+  - 产物：`output/film/成片_带语音.mp4`（1280×720@30，64.7s，语音落在 23–50s 三幕静音）
 - ⬜ 数字人口播（老照片 + 音频驱动，W5）
 - ⬜ L2 单图→3D 高斯场景（Flash3D / AnySplat，W6）
 
@@ -40,7 +46,8 @@ zhoujingzhaopian/
 │   ├── setup_env.sh          # 一键环境（Git Bash）
 │   ├── patch_depthflow.py    # depthflow 1.0.1 兼容补丁（幂等）
 │   ├── download_models.py    # 模型离线下载（镜像站直连，组装 HF 本地缓存）
-│   └── render_parallax.py    # L1 渲染驱动 + 自主设计相机运动
+│   ├── render_parallax.py    # L1 渲染驱动 + 自主设计相机运动
+│   └── make_film.py          # 成片剪辑（三幕拼接 + 字幕 + AI 标识 + 落幅）
 ├── assets/photos/            # 原始/修复后照片
 ├── assets/music/             # 配乐（注意版权！）
 ├── models/hf/                # 模型本地缓存（HF_HOME 指向这里，离线运行）
@@ -70,6 +77,11 @@ echo "你的key" > pipeline/llm_api.key    # 一行即可（GLM 地址与模型�
 
 # 5) 渲染一张照片的视差视频
 .venv/Scripts/python pipeline/render_parallax.py assets/photos/test_old_photo.jpg -m fly-in -t 6 -r 1280x720
+
+# 6) 剪成三幕成片（字幕 + AI 标识 + 落幅；--voice 接语音，--music 接配乐）
+.venv/Scripts/python pipeline/make_film.py --list                    # 先看分镜表
+.venv/Scripts/python pipeline/make_film.py --voice output/voice_reply.wav
+#    → output/film/成片.mp4
 ```
 
 选图经验（对视差效果影响最大）：**有纵深层次的街巷/廊道 > 正面平视的建筑立面**；人物当前景会有边缘拖影，正式镜头尽量避开或用 sway 小幅运动。

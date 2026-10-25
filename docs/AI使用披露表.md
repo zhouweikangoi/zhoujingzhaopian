@@ -20,6 +20,8 @@
 | ⬜ | LLM API（OpenAI 兼容：DeepSeek/通义/智谱均可，拟用 ⬜） | 接口已封装 `pipeline/llm_client.py`，密钥待填 `pipeline/llm_api.key`（第1行key/第2行base_url/第3行model） | 对话智能体（RAG 受限生成：仅依据检索史料 + 拒答词表） | 观众问题 + 检索史料片段 | 回答文本（附出处） | temperature 0.3 / max_tokens 400；无密钥时离线摘引史料 | 按所选 API 服务条款 |
 | ⬜ | Wav2Lip / EchoMimic | - | 数字人口播 | 修复照 + 音频 | 口播视频 | 待记录 | 待记录 |
 | 11 | FFmpeg（成片剪辑，团队自研驱动 `pipeline/make_film.py`） | 7.1（imageio-ffmpeg 内置）+ PIL 12.3.0 绘制片名卡/落幅卡/角标 | 成片剪辑：三幕拼接、字幕烧录、AI 标识落版、语音定位混音 | 各段落产物（修复照/上色照/视差镜头/语音） | 成片 mp4（1280×720@30） | ASS 字幕精确排版；幕间黑场转场；语音按幕定位（超长截断不串段）；片头统一声明 + 「AI 合成」角标 + 落幅标识 | FFmpeg LGPL/GPL（随 imageio-ffmpeg 分发），PIL HPND |
+| 12 | Flash3D（NeurIPS 2024, eldar/flash3d）+ UniDepth v1 vitl14（lpiccinelli-eth） | 论文官方权重 model_re10k_v2.pth（690MB，hf-mirror 获取）；UniDepth 权重 HF lpiccinelli/unidepth-v1-vitl14 | L2 单图→3D 高斯场景（"真走进去"环绕镜头） | 单张照片 | 28.7 万高斯 → gsplat 渲染环绕/推进视频 | 输入 384×256（pad→448×320）；推理 1.1s；峰值显存 2.28GB；关闭上游渲染路径，自研 gsplat 渲染层与相机轨迹（`pipeline/l2_flash3d.py`） | Flash3D 学术许可（非商业，参赛/教育用途）；UniDepth MIT |
+| 13 | gsplat（nerfstudio-project） | 1.4.0+pt22cu118 官方 Windows 轮子 | 高斯泼溅光栅化（替代需本机编译 CUDA 扩展的 diff-gaussian-rasterization） | 高斯参数 + 相机轨迹 | 渲染帧 | SH 度 1；render_mode=RGB；分块渲染控显存 | Apache-2.0 |
 
 ## 二、人工实质性贡献说明（重点）
 

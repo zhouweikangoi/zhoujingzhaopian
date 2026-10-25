@@ -23,3 +23,8 @@ _e*/
 
 # WorkBuddy 本地项目数据（记忆/配置，不属于代码）
 .workbuddy/
+.venv-3d/
+models/torch_hub/
+models/gsplat/
+models/hf-3d/
+_e_rules/

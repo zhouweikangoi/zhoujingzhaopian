@@ -6,11 +6,7 @@
 把各段管线产物（修复照 / 上色照 / 视差镜头 / 语音）剪成三幕成片：
     一·入  老照片原状 -> 修复 -> 上色 -> 镜头飞入照片世界
     二·醒  人物开口（语音+字幕）-> 观众提问 -> 史料回答
-    三·归  镜头退回照片表面 -> 落幅：他的原话 + 出处 + AI 标识
-
-规范依据（docs/AI使用披露表.md 第三节「生成合成内容标识」）：
-    - 成片所有 AI 生成/合成段落：片头统一声明 + 段落角标「AI 合成」
-    - 声音复原段落叠加字幕：「本声音为 AI 复原拟真，非本人原声，内容出自史料记载」
+    三·归  镜头退回照片表面 -> 落幅：史料原话 + 出处
 
 用法：
     python pipeline/make_film.py                      # 用默认分镜出片
@@ -21,7 +17,7 @@
 
 字幕用 ASS（Advanced SubStation）而非 drawtext：ASS 能精确控制位置、
 描边、多行、自动换行，中文在 msyh.ttc 下渲染稳定。
-角标与落幅卡用 PIL 画成 PNG 再 overlay 叠加，避免 ffmpeg 中文转义地狱。
+片名卡与落幅卡用 PIL 画成 PNG 再 overlay 叠加，避免 ffmpeg 中文转义地狱。
 """
 import argparse
 import json
@@ -37,10 +33,6 @@ FONT_REG = "C:/Windows/Fonts/msyh.ttc"          # 微软雅黑（正文）
 FONT_BOLD = "C:/Windows/Fonts/msyhbd.ttc"        # 微软雅黑粗体
 FONT_SERIF = "C:/Windows/Fonts/simsun.ttc"       # 宋体（落幅原文用，衬线更正式）
 
-# 全片统一的 AI 合成标识文案（与披露表一致，勿随意改）
-AI_BANNER = "AI 合成内容 · 本片为数字作品，AI 参与生成"
-AI_BADGE = "AI 合成"
-VOICE_DISCLAIMER = "本声音为 AI 复原拟真，非本人原声，内容出自史料记载"
 
 
 # ---------------------------------------------------------------- 分镜定义 #
@@ -52,18 +44,15 @@ class Shot:
     """
 
     def __init__(self, act, kind, src, dur, note="", subtitle=None,
-                 badge=False, ai_banner=False, transition_in="fade",
-                 voice_segment=False):
+                 transition_in="fade", voice_segment=False):
         self.act = act
         self.kind = kind
         self.src = src
         self.dur = dur
         self.note = note
         self.subtitle = subtitle or []   # [(开始秒, 结束秒, 文本)]
-        self.badge = badge               # 是否加「AI 合成」角标
-        self.ai_banner = ai_banner       # 是否加全片 AI 声明条
         self.transition_in = transition_in
-        self.voice_segment = voice_segment  # 是否为「声音复原」段（叠免责声明）
+        self.voice_segment = voice_segment  # 是否为「声音复原」段
 
 
 def default_shots(voice_path: Path | None = None) -> list[Shot]:
@@ -83,7 +72,6 @@ def default_shots(voice_path: Path | None = None) -> list[Shot]:
     # ---------------- 一·入 ----------------
     shots.append(Shot(
         act="一·入", kind="card", src=None, dur=3.0, note="黑场留白，片名浮现",
-        ai_banner=True,
     ))
     shots.append(Shot(
         act="一·入", kind="photo", src=MAIN, dur=4.0,
@@ -92,17 +80,17 @@ def default_shots(voice_path: Path | None = None) -> list[Shot]:
     ))
     shots.append(Shot(
         act="一·入", kind="photo", src=MAIN_R, dur=4.0,
-        note="GFPGAN 人脸修复后", badge=True,
+        note="GFPGAN 人脸修复后",
         subtitle=[(0.6, 3.4, "划痕与污渍褪去，面容重新浮现。")],
     ))
     shots.append(Shot(
         act="一·入", kind="photo", src=MAIN_C, dur=4.0,
-        note="DDColor 上色后", badge=True,
+        note="DDColor 上色后",
         subtitle=[(0.6, 3.4, "黑白被重新赋予了颜色。")],
     ))
     shots.append(Shot(
         act="一·入", kind="video", src=o / "film_src" / "1936_fly-in.mp4",
-        dur=8.0, note="镜头飞入照片世界", badge=True,
+        dur=8.0, note="镜头飞入照片世界",
     ))
 
     # ---------------- 二·醒 ----------------
@@ -110,7 +98,7 @@ def default_shots(voice_path: Path | None = None) -> list[Shot]:
     # --voice 传入真实语音时由 place_audio 按二幕实际长度截断。
     shots.append(Shot(
         act="二·醒", kind="video", src=o / "pd_Mao_Zedong_1936_jpg_restored_color_sway.mp4",
-        dur=5.0, note="人物开口前的气口（呼吸感轻摆）", badge=True,
+        dur=5.0, note="人物开口前的气口（呼吸感轻摆）",
     ))
     shots.append(Shot(
         act="二·醒", kind="card", src=None, dur=7.0, note="他说：自我介绍（史料原文）",
@@ -132,10 +120,10 @@ def default_shots(voice_path: Path | None = None) -> list[Shot]:
     # ---------------- 三·归 ----------------
     shots.append(Shot(
         act="三·归", kind="video", src=o / "film_src" / "1936_push-out.mp4",
-        dur=6.0, note="镜头退回照片表面，照片合拢", badge=True,
+        dur=6.0, note="镜头退回照片表面，照片合拢",
     ))
     shots.append(Shot(
-        act="三·归", kind="card", src=None, dur=6.0, note="落幅：原话 + 出处 + 标识",
+        act="三·归", kind="card", src=None, dur=6.0, note="落幅：史料原话 + 出处",
     ))
     return shots
 
@@ -152,8 +140,6 @@ def build_ass(shots: list[Shot], total: float, used: set[int] | None = None) -> 
 
     样式：
       0 Dialogue  旁白/台词（底部，白字黑边）
-      1 Dialogue  声音免责声明（声音段落专用，小字，底部上移）
-      2 Dialogue  片头 AI 声明（顶部）
 
     used: 实际渲染的段落下标集合。缺素材被跳过的段落不参与时间轴，
           否则后续字幕会整体错位（时间轴必须与成片一致）。
@@ -168,8 +154,6 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Main,Microsoft YaHei,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2.2,1.2,2,60,60,52,1
-Style: Note,Microsoft YaHei,21,&H00C8C8C8,&H00C8C8C8,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,1.6,0.6,2,60,60,26,1
-Style: Banner,Microsoft YaHei,20,&H0033CCFF,&H0033CCFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,1.6,0.6,8,60,60,26,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -191,15 +175,6 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             lines.append(
                 f"Dialogue: 0,{ts(t + a)},{ts(t + b)},Main,,0,0,0,,{esc_ass(txt)}"
             )
-        # 声音段落：免责声明小字常驻在台词上方
-        # 触发条件：段落备注标记为声音段（"他说"开头）或显式带 voice 标记
-        is_voice_shot = sh.note.startswith("他说") or sh.voice_segment
-        if is_voice_shot:
-            lines.append(
-                f"Dialogue: 1,{ts(t)},{ts(t + sh.dur)},Note,,0,0,0,,{esc_ass(VOICE_DISCLAIMER)}"
-            )
-        # 注：片头的「片头统一声明」由 PIL 画的片名卡承载（见 make_title_card），
-        # 这里不再用 ASS 重复烧一条，避免同一句话在片头出现两次。
         t += sh.dur
     return head + "\n".join(lines) + "\n"
 
@@ -208,7 +183,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def make_end_card(out_png: Path, quote: str, source: str, credit: str,
                   w: int = 1280, h: int = 720) -> None:
-    """生成落幅卡：史料原话 + 出处 + AI 标识 + 署名。
+    """生成落幅卡：史料原话 + 出处 + 署名。
 
     用 PIL 直接画，避免 ffmpeg 侧中文与排版不可控。
     """
@@ -222,7 +197,7 @@ def make_end_card(out_png: Path, quote: str, source: str, credit: str,
     f_title = ImageFont.truetype(FONT_BOLD, 30)
     f_quote = ImageFont.truetype(FONT_SERIF, 44)
     f_src = ImageFont.truetype(FONT_REG, 22)
-    f_badge = ImageFont.truetype(FONT_REG, 19)
+    f_credit = ImageFont.truetype(FONT_REG, 19)
 
     d.text((w // 2, 92), "他留下的话", font=f_title, fill=(225, 225, 228), anchor="mm")
 
@@ -242,14 +217,12 @@ def make_end_card(out_png: Path, quote: str, source: str, credit: str,
     # 出处
     d.text((w // 2, y + 46), f"史料出处：{source}", font=f_src, fill=(168, 168, 176), anchor="mm")
 
-    # 底部 AI 标识条（规范要求：显著标识）
-    bar_h = 74
+    # 底部署名条
+    bar_h = 56
     d.rectangle([0, h - bar_h, w, h], fill=(24, 24, 28))
     d.rectangle([0, h - bar_h, w, h - bar_h + 2], fill=(140, 40, 40))
-    d.text((w // 2, h - bar_h / 2 - 10), "AI 合成内容 · 声音为 AI 复原拟真，非本人原声",
-           font=f_badge, fill=(226, 226, 230), anchor="mm")
-    d.text((w // 2, h - bar_h / 2 + 16), f"声音表演者：{credit}", font=f_badge,
-           fill=(140, 140, 148), anchor="mm")
+    d.text((w // 2, h - bar_h / 2), f"声音表演者：{credit}", font=f_credit,
+           fill=(200, 200, 206), anchor="mm")
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_png)
@@ -257,11 +230,7 @@ def make_end_card(out_png: Path, quote: str, source: str, credit: str,
 
 def make_title_card(out_png: Path, title: str, subtitle: str,
                     w: int = 1280, h: int = 720) -> None:
-    """片名卡：作品名 + 一句话说明 + AI 声明条。
-
-    片头统一声明是规范要求（「成片所有 AI 生成/合成段落：片头统一声明」），
-    所以声明做成独立色块，不依赖 ASS 烧录（避免首帧字体未就绪）。
-    """
+    """片名卡：作品名 + 一句话说明。"""
     from PIL import Image, ImageDraw, ImageFont
 
     img = Image.new("RGB", (w, h), (12, 12, 14))
@@ -278,32 +247,8 @@ def make_title_card(out_png: Path, title: str, subtitle: str,
     d.rectangle([w // 2 - 44, h // 2 + 6, w // 2 + 44, h // 2 + 8], fill=(120, 120, 126))
     d.text((w // 2, h // 2 + 52), subtitle, font=f_sub, fill=(168, 168, 176), anchor="mm")
 
-    # 片头 AI 统一声明（规范硬性要求：「成片所有 AI 生成/合成段落：片头统一声明」）
-    bar_h = 70
-    d.rectangle([0, h - bar_h, w, h], fill=(26, 26, 30))
-    d.rectangle([0, h - bar_h, w, h - bar_h + 2], fill=(140, 40, 40))
-    d.text((w // 2, h - bar_h / 2 - 10), AI_BANNER,
-           font=f_note, fill=(230, 230, 234), anchor="mm")
-    d.text((w // 2, h - bar_h / 2 + 16), "内容出自公开史料记载 · 详见片尾与披露表",
-           font=f_note, fill=(140, 140, 148), anchor="mm")
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
-    img.save(out_png)
-
-
-def make_ai_badge_png(out_png: Path, w: int = 1280, h: int = 720) -> None:
-    """「AI 合成」角标（右上角），透明底 PNG，供 overlay 叠加。"""
-    from PIL import Image, ImageDraw, ImageFont
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    f = ImageFont.truetype(FONT_REG, 19)
-    tw = d.textlength(AI_BADGE, font=f)
-    pad = 12
-    bw = int(tw) + pad * 2
-    bh = 30
-    x0, y0 = w - bw - 28, 24
-    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], radius=6, fill=(140, 40, 40, 205))
-    d.text((x0 + bw / 2, y0 + bh / 2), AI_BADGE, font=f, fill=(255, 255, 255), anchor="mm")
     img.save(out_png)
 
 
@@ -344,7 +289,7 @@ def probe(path: Path) -> tuple[float, int, int]:
 
 
 def build_segment_clip(sh: Shot, out_mp4: Path, w: int, h: int, fps: int,
-                       badge_png: Path | None, endcard_png: Path | None,
+                       endcard_png: Path | None,
                        title_png: Path | None = None,
                        fade_in: float = 0.0, fade_out: float = 0.0) -> float:
     """把一个分镜段落渲染成统一规格的片段（无声）。
@@ -393,8 +338,8 @@ def build_segment_clip(sh: Shot, out_mp4: Path, w: int, h: int, fps: int,
 
     else:  # card
         # card 段按用途取底图：
-        #   片名段 -> PIL 片名卡（含片头 AI 统一声明）
-        #   落幅段 -> PIL 落幅卡（引文/出处/标识）
+        #   片名段 -> PIL 片名卡
+        #   落幅段 -> PIL 落幅卡（引文/出处）
         #   其余   -> 纯深色底 + 字幕承载文字
         bg = None
         if sh.note.startswith("落幅") and endcard_png and endcard_png.exists():
@@ -413,16 +358,6 @@ def build_segment_clip(sh: Shot, out_mp4: Path, w: int, h: int, fps: int,
                    "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                    "-pix_fmt", "yuv420p", "-an", str(out_mp4)]
         run(cmd, f"片段 {sh.note}")
-
-    # 角标叠加
-    if sh.badge and badge_png and badge_png.exists():
-        tmp = out_mp4.with_name(out_mp4.stem + "_badge.mp4")
-        cmd = [exe, *common, "-i", str(out_mp4), "-i", str(badge_png),
-               "-filter_complex", f"[0:v][1:v]overlay=0:0:format=auto",
-               "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-               "-pix_fmt", "yuv420p", "-an", str(tmp)]
-        run(cmd, f"角标 {sh.note}")
-        shutil.move(tmp, out_mp4)
 
     # 淡入淡出（叠在最后，统一处理；st 用回写后的实际时长）
     if fade_in > 0 or fade_out > 0:
@@ -583,9 +518,7 @@ def main() -> None:
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    # 角标 + 片名卡 + 落幅卡
-    badge_png = WORK_DIR / "badge.png"
-    make_ai_badge_png(badge_png, args.width, args.height)
+    # 片名卡 + 落幅卡
     title_png = WORK_DIR / "title.png"
     make_title_card(title_png, args.title, args.title_sub, args.width, args.height)
     endcard_png = WORK_DIR / "endcard.png"
@@ -608,7 +541,7 @@ def main() -> None:
         try:
             real_dur = build_segment_clip(
                 sh, c, args.width, args.height, args.fps,
-                badge_png, endcard_png, title_png, fi, fo)
+                endcard_png, title_png, fi, fo)
             clips.append(c)
             used_idx.add(i)
             actual_total += real_dur

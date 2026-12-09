@@ -2,7 +2,10 @@
 .venv/
 .venv-voice/
 models/
-output/
+# output 整体忽略，但放行课程大作业交付物（三态图/对比图/日志）供队友写报告
+output/*
+!output/coursework/
+!output/coursework/**
 pipeline/pexels_api.key
 pipeline/llm_api.key
 __pycache__/

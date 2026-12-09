@@ -1,6 +1,6 @@
 # 《走进一张照片》
 
-> 2026 第十四届全国大学生数字媒体科技作品及创意竞赛 参赛作品（吴组 · 数媒）
+> 智能媒体技术基础课程大作业（原竞赛选题，现按课程大作业推进）
 >
 > 一句话：一张先烈的老照片，修复、上色，镜头飞入 3D 化的照片世界，照片里的人用复原的声音开口，观众可以与"他"对话；镜头退回，照片合拢，留下他的原话。
 
@@ -29,8 +29,8 @@
 - ✅ **语料/素材合规线**：公开高置信史料为主线（馆方函降为可选加分）；Commons 抓取器带协议过滤
 - ✅ **成片剪辑链已跑通**（W7）：`pipeline/make_film.py` 把各段产物剪成三幕成片
   - 三幕结构：一·入（原照→修复→上色→飞入）· 二·醒（人物→提问→史料回答）· 三·归（退回→落幅）
-  - 字幕用 ASS 精确排版；「AI 合成」角标 + 片头统一声明 + 落幅 AI 标识（依 `docs/AI使用披露表.md` 第三节）
-  - 落幅卡含史料原话（宋体）+ 出处 + AI 拟真标识 + 声音表演者署名
+  - 字幕用 ASS 精确排版；片名卡 + 落幅卡 + 幕间转场
+  - 落幅卡含史料原话（宋体）+ 出处 + 声音表演者署名
   - 幕间黑场转场、语音按幕定位（超长自动截断，不串到三幕）
   - 产物：`output/film/成片_带语音.mp4`（1280×720@30，64.7s，语音落在 23–50s 三幕静音）
 - ⬜ 数字人口播（老照片 + 音频驱动，W5）
@@ -47,12 +47,12 @@ zhoujingzhaopian/
 │   ├── patch_depthflow.py    # depthflow 1.0.1 兼容补丁（幂等）
 │   ├── download_models.py    # 模型离线下载（镜像站直连，组装 HF 本地缓存）
 │   ├── render_parallax.py    # L1 渲染驱动 + 自主设计相机运动
-│   └── make_film.py          # 成片剪辑（三幕拼接 + 字幕 + AI 标识 + 落幅）
+│   └── make_film.py          # 成片剪辑（三幕拼接 + 字幕 + 落幅）
 ├── assets/photos/            # 原始/修复后照片
 ├── assets/music/             # 配乐（注意版权！）
 ├── models/hf/                # 模型本地缓存（HF_HOME 指向这里，离线运行）
 ├── output/                   # 渲染成品
-└── docs/                     # 策划书框架 / AI披露表 / 授权清单 / 8周排期
+└── docs/                     # 课程大作业供稿 / 素材清单 / 授权清单
 ```
 
 ## 快速开始（Windows + Git Bash）
@@ -78,7 +78,7 @@ echo "你的key" > pipeline/llm_api.key    # 一行即可（GLM 地址与模型�
 # 5) 渲染一张照片的视差视频
 .venv/Scripts/python pipeline/render_parallax.py assets/photos/test_old_photo.jpg -m fly-in -t 6 -r 1280x720
 
-# 6) 剪成三幕成片（字幕 + AI 标识 + 落幅；--voice 接语音，--music 接配乐）
+# 6) 剪成三幕成片（字幕 + 落幅；--voice 接语音，--music 接配乐）
 .venv/Scripts/python pipeline/make_film.py --list                    # 先看分镜表
 .venv/Scripts/python pipeline/make_film.py --voice output/voice_reply.wav
 #    → output/film/成片.mp4
@@ -123,7 +123,7 @@ depthflow 1.0.1 在本环境（Python 3.10 + 新版 cyclopts）下有两处不�
 | W3-W4 | 声音复原（方言捐赠音色微调）+ RAG 对话智能体 | 创新+技术 |
 | W5 | 数字人口播 + 对话段整合 | 创新+完成度 |
 | W6 | L2 关键镜头（单图 3D 场景） | 技术 |
-| W7 | 成片剪辑、配乐、字幕、AI 标识 | 展示 |
-| W8 | 答辩材料、AI 披露表、授权归档 | 规范 |
+| W7 | 成片剪辑、配乐、字幕 | 展示 |
+| W8 | 提交材料、授权归档 | 规范 |
 
-详见 docs/8周排期.md、docs/策划书框架.md、docs/AI使用披露表.md、docs/授权要点清单.md。
+详见 docs/8周排期.md、docs/课程大作业-给B的素材与跑图任务.md、docs/授权要点清单.md。

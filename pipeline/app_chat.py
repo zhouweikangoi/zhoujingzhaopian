@@ -4,7 +4,7 @@
 展陈交互界面（Gradio）· 《走进一张照片》
 
 链路：文字提问 → 史料检索 → LLM（API/离线双模，拒答边界+出处）→ TTS 合成语音
-合规：常驻"AI 生成内容"标识；每条回答附出处；语音为合成音
+每条回答附出处；语音为合成音
 用法：
     python pipeline/app_chat.py                 # 网页界面 http://127.0.0.1:7860
     python pipeline/app_chat.py --cli "问题"    # 命令行冒烟测试（不起界面）
@@ -22,12 +22,6 @@ for _k, _v in (("HF_HOME", str(PROJECT / "models" / "hf")),
                ("HF_HUB_OFFLINE", "1"), ("TRANSFORMERS_OFFLINE", "1"),
                ("TOKENIZERS_PARALLELISM", "false")):
     os.environ.setdefault(_k, _v)
-
-AI_BANNER = (
-    "⚠️ **AI 生成内容**：文字回答由模型依据史料库生成，语音为合成音，可能出错；"
-    "一切以展陈史料为准。"
-)
-
 
 def ask(question: str) -> tuple[str, str, str, str | None]:
     """问题 → (回答文本含出处, 出处, 模式, 语音文件路径|None)"""
@@ -68,13 +62,13 @@ def ui() -> None:
         return hist, hist, audio, ""
 
     with gr.Blocks(title="走进一张照片 · 展陈交互（测试模式）") as demo:
-        gr.Markdown(f"## 《走进一张照片》· 展陈交互（测试模式）\n\n{AI_BANNER}")
+        gr.Markdown("## 《走进一张照片》· 展陈交互（测试模式）")
         chat = gr.Chatbot(label="对话", height=380)  # gradio 6.x：仅 messages 格式，无需 type 参数
         q = gr.Textbox(label="你的问题（文字）", placeholder="例如：红军哪一年到达陕北？")
         with gr.Row():
             btn = gr.Button("提问", variant="primary")
             clr = gr.Button("清空")
-        audio = gr.Audio(label="语音回答（AI 合成音）", autoplay=True, type="filepath")
+        audio = gr.Audio(label="语音回答", autoplay=True, type="filepath")
         state = gr.State([])
         btn.click(on_submit, [q, state], [chat, state, audio, q])
         clr.click(lambda: ([], [], None, ""), None, [chat, state, audio, q])

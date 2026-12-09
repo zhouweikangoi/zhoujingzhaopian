@@ -1,0 +1,95 @@
+=== 批量跑图开始 ===
+[01:22:57] START metropole_hotel_1930
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[完成] metropole_hotel_1930.jpg -> metropole_hotel_1930_restored.jpg
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[自动] 批次最大边长 817px -> input_size=512（≥1000px 用 768，见实验 E008）
+[上色] 设备: cuda | 权重=modelscope | input_size=512 | 门控=开 | 暗部补色x1.4 | 高光中性化 | 人脸解析约束
+[解析] metropole_hotel_1930_restored.jpg: 未检出人脸，跳过
+[完成] metropole_hotel_1930_restored.jpg -> metropole_hotel_1930_restored_color.jpg
+[01:23:22] OK(best) metropole_hotel_1930 24s
+[01:23:22] START nanking_road_1930s
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[完成] nanking_road_1930s.jpg -> nanking_road_1930s_restored.jpg
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[自动] 批次最大边长 1600px -> input_size=768（≥1000px 用 768，见实验 E008）
+[钉住] --gate 开启，input_size 768 -> 512（768+ 属 OOD，见 E049；768 仅作门控多尺度的一路）
+[上色] 设备: cuda | 权重=modelscope | input_size=512 | 门控=开 | 暗部补色x1.4 | 高光中性化 | 人脸解析约束
+[解析] nanking_road_1930s_restored.jpg: 未检出人脸，跳过
+[完成] nanking_road_1930s_restored.jpg -> nanking_road_1930s_restored_color.jpg
+[01:23:47] OK(best) nanking_road_1930s 25s
+[01:23:47] START nanking_road_street_1930s
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[完成] nanking_road_street_1930s.jpg -> nanking_road_street_1930s_restored.jpg
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[自动] 批次最大边长 800px -> input_size=512（≥1000px 用 768，见实验 E008）
+[上色] 设备: cuda | 权重=modelscope | input_size=512 | 门控=开 | 暗部补色x1.4 | 高光中性化 | 人脸解析约束
+[解析] nanking_road_street_1930s_restored.jpg: 未检出人脸，跳过
+[完成] nanking_road_street_1930s_restored.jpg -> nanking_road_street_1930s_restored_color.jpg
+[01:24:11] OK(best) nanking_road_street_1930s 23s
+[01:24:11] START shanghai_bund_1930
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[完成] shanghai_bund_1930.jpg -> shanghai_bund_1930_restored.jpg
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[自动] 批次最大边长 1800px -> input_size=768（≥1000px 用 768，见实验 E008）
+[钉住] --gate 开启，input_size 768 -> 512（768+ 属 OOD，见 E049；768 仅作门控多尺度的一路）
+[上色] 设备: cuda | 权重=modelscope | input_size=512 | 门控=开 | 暗部补色x1.4 | 高光中性化 | 人脸解析约束
+[解析] shanghai_bund_1930_restored.jpg: 未检出人脸，跳过
+[完成] shanghai_bund_1930_restored.jpg -> shanghai_bund_1930_restored_color.jpg
+[01:24:34] OK(best) shanghai_bund_1930 23s
+[01:24:34] START shanghai_bund_1930s
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[完成] shanghai_bund_1930s.jpg -> shanghai_bund_1930s_restored.jpg
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[自动] 批次最大边长 500px -> input_size=512（≥1000px 用 768，见实验 E008）
+[上色] 设备: cuda | 权重=modelscope | input_size=512 | 门控=开 | 暗部补色x1.4 | 高光中性化 | 人脸解析约束
+[解析] shanghai_bund_1930s_restored.jpg: 未检出人脸，跳过
+[完成] shanghai_bund_1930s_restored.jpg -> shanghai_bund_1930s_restored_color.jpg
+[01:24:57] OK(best) shanghai_bund_1930s 22s
+[01:24:57] START woman_pongee_1920s
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[完成] woman_pongee_1920s.jpg -> woman_pongee_1920s_restored.jpg
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[自动] 批次最大边长 1800px -> input_size=768（≥1000px 用 768，见实验 E008）
+[钉住] --gate 开启，input_size 768 -> 512（768+ 属 OOD，见 E049；768 仅作门控多尺度的一路）
+[上色] 设备: cuda | 权重=modelscope | input_size=512 | 门控=开 | 暗部补色x1.4 | 高光中性化 | 人脸解析约束
+[解析] woman_pongee_1920s_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] woman_pongee_1920s_restored.jpg -> woman_pongee_1920s_restored_color.jpg
+[01:25:21] OK(best) woman_pongee_1920s 24s
+[01:25:21] ALL DONE

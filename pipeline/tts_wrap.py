@@ -9,7 +9,7 @@ TTS 封装（句子切分 → 分句合成 → ffmpeg 拼接）
 - cosyvoice2 ：预留接口——表演者录音就位后在 .venv-voice 中接入
                （docs/声源方案-表演型拟真.md）
 
-一切合成音频均为 AI 合成语音，界面必须常驻标识（见 app_chat.py）。
+合成音频供展陈交互界面播放。
 用法：python pipeline/tts_wrap.py "句子一。句子二！" output/tts_test.wav
 """
 import json

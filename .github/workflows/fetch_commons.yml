@@ -1,0 +1,29 @@
+name: fetch-commons-assets
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download public-domain photos
+        run: |
+          mkdir -p assets/photos/commons_new
+          python3 - <<'PYEOF'
+          import urllib.request, os, json
+          files = {"shanghai_bund_1930.jpg": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1930_Shanghai.jpg", "shanghai_bund_1930s.jpg": "https://upload.wikimedia.org/wikipedia/commons/9/91/1930s_shanghai_city.jpg", "nanking_road_1930s.jpg": "https://upload.wikimedia.org/wikipedia/commons/a/af/Nanking_Road%2C_Shanghai%2C_circa_1930s.jpg", "nanking_road_street_1930s.jpg": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Shanghai_Nanking_Road_1930s.jpeg", "metropole_hotel_1930.jpg": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Metropole_Hotel_under_construction%2C_Shanghai%2C_15_September_1930.jpg", "woman_pongee_1920s.jpg": "https://upload.wikimedia.org/wikipedia/commons/0/02/Woman_in_Pongee_clothes_1920s.jpg"}
+          for name, url in files.items():
+            req = urllib.request.Request(url, headers={'User-Agent':' coursework-asset-fetch/1.0'})
+            data = urllib.request.urlopen(req, timeout=60).read()
+            open('assets/photos/commons_new/' + name, 'wb').write(data)
+            print('downloaded', name, len(data))
+          PYEOF
+      - name: Commit assets
+        run: |
+          git config user.name "asset-bot"
+          git config user.email "asset-bot@users.noreply.github.com"
+          git add assets/photos/commons_new
+          git commit -m "chore: 下载公版老照片素材(街景5+人像1)供课程大作业" || echo "nothing to commit"
+          git push

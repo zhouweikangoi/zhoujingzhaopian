@@ -12,13 +12,21 @@ jobs:
         run: |
           mkdir -p assets/photos/commons_new
           python3 - <<'PYEOF'
-          import urllib.request, os, json
+          import urllib.request, time
           files = {"shanghai_bund_1930.jpg": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1930_Shanghai.jpg", "shanghai_bund_1930s.jpg": "https://upload.wikimedia.org/wikipedia/commons/9/91/1930s_shanghai_city.jpg", "nanking_road_1930s.jpg": "https://upload.wikimedia.org/wikipedia/commons/a/af/Nanking_Road%2C_Shanghai%2C_circa_1930s.jpg", "nanking_road_street_1930s.jpg": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Shanghai_Nanking_Road_1930s.jpeg", "metropole_hotel_1930.jpg": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Metropole_Hotel_under_construction%2C_Shanghai%2C_15_September_1930.jpg", "woman_pongee_1920s.jpg": "https://upload.wikimedia.org/wikipedia/commons/0/02/Woman_in_Pongee_clothes_1920s.jpg"}
           for name, url in files.items():
-            req = urllib.request.Request(url, headers={'User-Agent':' coursework-asset-fetch/1.0'})
-            data = urllib.request.urlopen(req, timeout=60).read()
-            open('assets/photos/commons_new/' + name, 'wb').write(data)
-            print('downloaded', name, len(data))
+            for attempt in range(4):
+              try:
+                req = urllib.request.Request(url, headers={'User-Agent':'coursework-asset-fetch/1.0 (educational)'})
+                data = urllib.request.urlopen(req, timeout=90).read()
+                open('assets/photos/commons_new/' + name, 'wb').write(data)
+                print('downloaded', name, len(data))
+                break
+              except Exception as e:
+                print('retry', name, attempt, str(e)[:80])
+                time.sleep(12 * (attempt + 1))
+            else:
+              print('FAILED', name)
           PYEOF
       - name: Commit assets
         run: |

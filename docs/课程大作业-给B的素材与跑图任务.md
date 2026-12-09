@@ -39,14 +39,25 @@ venv/Scripts/python.exe pipeline/restore_photo.py <照片> --stage all --preset 
 
 每人交 100～200 字原始材料，你负责这几块：
 
+- **编程环境配置清单**（见下）
 - 素材来源与功能介绍文字（含来源链接）
 - 上色过程文字 + 原理图 + 前后对比图
 - "遇到的问题及解决过程"文字 + 版本对比表
 - "结论及分析"文字（结合成图结果写）
 
-## 环境口径
+## 编程环境配置清单（必交）
 
-报告里要写"编程环境介绍"，**统一写你的环境**（你熟，答辩能讲细节）。我这边 `haunjing` 那套留作备份验证，不写进报告。
+报告必写"编程环境介绍"，**统一写你的环境**（你熟，答辩能讲细节）。我这边 `haunjing` 那套留作备份验证，不写进报告。
+
+请按下面字段写一份，100～200 字即可，郑直接抄进报告：
+
+- 操作系统与版本
+- Python 版本
+- PyTorch 版本 + CUDA 版本
+- GPU 型号与显存
+- 关键依赖及版本：opencv、numpy、basicsr、gfpgan、facexlib、realesrgan
+- 模型及权重：GFPGAN v1.4、DDColor（modelscope 权重），版本/来源写清
+- 环境复现方式：仓库 `pipeline/setup_env.sh`
 
 ## 注意
 

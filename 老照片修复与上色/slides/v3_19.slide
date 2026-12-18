@@ -11,10 +11,10 @@
         <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>结论</Text>
         <Box style={{ flexDirection: 'column', gap: 8, marginTop: 12 }}>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 高光假色 −16~40%，暗部实色 +10~44%，六组指标全部同向。</Text>
-          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 优化全关即等价上游（maxdiff = 0），可随时回退做对照。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 优化全关即等价上游（maxdiff=0）可回退；每项改动有 E 编号依据。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 6 张 best 档一次跑通；修复无系统增益，已默认关闭（E052）。</Text>
-          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 每项优化都有 E 编号依据，改完必有回归验证。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 学习式精修（E053）：中性假色 −78% 可学，彩色保真代价过大，不替换管线。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· v6 扩容验证（2998 图 + 3.73M）：保真增益不显著，规模非瓶颈。</Text>
         </Box>
       </Box>
 
@@ -35,7 +35,7 @@
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 换更细粒度人脸分割，或直接去掉该开关。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 高光阈值按面积自适应，专治高调图。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 门控 4 路推理缓存与并行，把 17% 耗时压回去。</Text>
-          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 更大模型与跨域真值（早期彩照）重试 learned refiner。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 跨域真值（早期彩照/手工上色）与配方级创新重试 learned refiner。</Text>
         </Box>
       </Box>
     </Box>

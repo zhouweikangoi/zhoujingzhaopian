@@ -1,0 +1,63 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>02 技术方案</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>什么时候启用修复：五种情形一张表</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+    <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>默认 --stage all 会先过 faces 阶段；按素材情形决定“开着、跳过还是调参”。</Text>
+
+    <Table
+      style={{ width: 1160, height: 392, marginTop: 12 }}
+      defaultTextStyle={{ fontSize: 16, color: '#1A2230', textAlign: 'left' }}
+      defaultParagraphStyle={{ textAlign: 'left', lineHeight: 1.3 }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+      cells={[
+        [
+          { text: '序号', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17, textAlign: 'center' }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '素材情形', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '做法', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '依据（实测 / 编号）', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0E3F8C' } } }
+        ],
+        [
+          { text: '01', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '有人脸，要近景、放大或进成片', textStyle: { bold: true, color: '#0E3F8C' } },
+          '开：默认 --stage all',
+          '五官轮廓更清楚；70 条件皮肤纹理中位 133.9 → 364.0（E052）'
+        ],
+        [
+          { text: '02', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '纯街景，画面里没有脸', textStyle: { bold: true, color: '#0E3F8C' } },
+          '跳过：只跑 --stage color',
+          '无脸时 GFPGAN 不改像素；终图差 <0.1% 像素（E051 第一批）'
+        ],
+        [
+          { text: '03', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '低清人脸，怕塑料感 / 蜡像感', textStyle: { bold: true, color: '#0E3F8C' } },
+          '开，但保持混合：--face-blend 0.85',
+          '混回 15% 原始颗粒，清晰度仅损失 12%（E038，best 档默认）'
+        ],
+        [
+          { text: '04', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '小脸（<60px）或本来就糊', textStyle: { bold: true, color: '#0E3F8C' } },
+          '谨慎：先看 _restored.jpg，必要时 0.9',
+          '小脸纹理被锐化（p06 191→510、p08 724→1290）；70 条件中位 133.9→364.0（E052）'
+        ],
+        [
+          { text: '05', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '只关心颜色、不需要脸结构', textStyle: { bold: true, color: '#0E3F8C' } },
+          '跳过；别指望修复提升色彩指标',
+          '12 项指标仅翻转稳定性过 Holm 且为负；高光/暗部 C* 35/35 平局（E052）'
+        ]
+      ]}
+    />
+
+    <Box style={{ marginTop: 14, height: 50, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 18, color: '#FFFFFF' }}>判断顺序：先看有没有脸 → 再看脸大不大 → 最后看你要“结构”还是要“颗粒”。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片修复与上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>10</Text>
+  </Box>
+</Slide>

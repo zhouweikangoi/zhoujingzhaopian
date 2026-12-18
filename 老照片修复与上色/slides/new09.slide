@@ -1,0 +1,77 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>02 技术方案</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>修复的作用：GFPGAN 改了什么、没改什么</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+    <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>E051 顺序对照：8 张带脸照片，A = 直接上色，B = 先修复再上色，两组只差 faces 阶段。</Text>
+
+    <Box style={{ flexDirection: 'row', gap: 24, marginTop: 12, height: 300 }}>
+      <Box style={{ width: 444, flexDirection: 'row', gap: 12 }}>
+        <Box style={{ width: 216, flexDirection: 'column' }}>
+          <Image src="assets/restore_before.jpg" style={{ width: 216, height: 262, objectFit: 'cover', borderRadius: 4, border: '1px solid #E5E7EB' }} />
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 6, textAlign: 'center' }}>原图（灰度 · 有颗粒）</Text>
+        </Box>
+        <Box style={{ width: 216, flexDirection: 'column' }}>
+          <Image src="assets/restore_after.jpg" style={{ width: 216, height: 262, objectFit: 'cover', borderRadius: 4, border: '1px solid #3D7BD9' }} />
+          <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 6, textAlign: 'center' }}>修复后（face-blend 0.85）</Text>
+        </Box>
+      </Box>
+
+      <Box style={{ width: 692, flexDirection: 'column', gap: 10 }}>
+        <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1E4FA8', width: 30, lineHeight: 1.5 }}>01</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55, flex: 1 }}><span style={{ fontWeight: 'bold', color: '#0E3F8C' }}>只改人脸，不改背景</span>　GFPGAN 检出人脸 → 对齐 → 修复 → 贴回；无脸时原样直通。修复只改动 0.31–1.47% 像素，全部落在脸上。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1E4FA8', width: 30, lineHeight: 1.5 }}>02</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55, flex: 1 }}><span style={{ fontWeight: 'bold', color: '#0E3F8C' }}>脸更清楚，但纹理双向变化</span>　大而软的脸被抹平（皮肤 lap_var 277.8 → 41.3）；小而糊的脸被锐化出细节（190.9 → 510.2）。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1E4FA8', width: 30, lineHeight: 1.5 }}>03</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55, flex: 1 }}><span style={{ fontWeight: 'bold', color: '#0E3F8C' }}>对上色：肤色略稳，不是全面增益</span>　肤色色相离散 6.85 → 6.30、翻转肤色 Δab 4.13 → 3.72（各 5/8 张改善），但 11 项指标无一显著。</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 12, height: 74 }}>
+      <Box style={{ width: 278, background: '#F0F5FC', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 18px' }}>
+        <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 100 }}>18→20</Text>
+        <Box style={{ flexDirection: 'column', flex: 1 }}>
+          <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#0E3F8C' }}>人脸解析检出脸数</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', marginTop: 2 }}>2 张各多检出 1 张脸</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 278, background: '#F0F5FC', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 18px' }}>
+        <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 100 }}>5 / 8</Text>
+        <Box style={{ flexDirection: 'column', flex: 1 }}>
+          <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#0E3F8C' }}>肤色色相更集中</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', marginTop: 2 }}>其余 2 张略差、1 张持平</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 278, background: '#F0F5FC', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 18px' }}>
+        <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 100 }}>6 / 8</Text>
+        <Box style={{ flexDirection: 'column', flex: 1 }}>
+          <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#0E3F8C' }}>暗部 C* 略降</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', marginTop: 2 }}>12.00 → 11.48（未显著）</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 278, background: '#F0F5FC', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 18px' }}>
+        <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', width: 100 }}>+11 s</Text>
+        <Box style={{ flexDirection: 'column', flex: 1 }}>
+          <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#0E3F8C' }}>8 张 faces 耗时</Text>
+          <Text style={{ fontSize: 12, color: '#4A5568', marginTop: 2 }}>26s → 37s（+42%）</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 10, height: 48, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 18, color: '#FFFFFF' }}>一句话：修复负责“脸的结构与可检出性”，上色负责“颜色”——它让脸更清楚，但没让上色指标系统变好。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片修复与上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>09</Text>
+  </Box>
+</Slide>

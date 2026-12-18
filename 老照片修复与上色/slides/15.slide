@@ -1,0 +1,14 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7F9FC', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', left: 80, top: 112, width: 900, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 160, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>04</Text>
+    <Text style={{ fontSize: 54, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.2, marginTop: 20 }}>问题与展望</Text>
+    <Box style={{ width: 96, height: 4, background: '#1E4FA8', marginTop: 26 }} />
+    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6, marginTop: 24 }}>把调试中踩过的坑、仍存在的边界与下一步计划讲清楚。</Text>
+    <Box style={{ flexDirection: 'column', gap: 10, marginTop: 16 }}>
+      <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>· 五个典型问题与对应解法</Text>
+      <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>· 三条结论 + 四条已知限制</Text>
+      <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>· 下一步：肤色补偿、解析去留、耗时压缩</Text>
+    </Box>
+  </Box>
+</Slide>

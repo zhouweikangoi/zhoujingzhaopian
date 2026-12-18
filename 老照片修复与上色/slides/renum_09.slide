@@ -1,0 +1,74 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>02 技术方案</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>六项优化：分别处理假色、暗部与肤色</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flexDirection: 'column', gap: 20, marginTop: 16 }}>
+      <Box style={{ flexDirection: 'row', gap: 40, height: 112 }}>
+        <Box style={{ width: 560, flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', width: 50, lineHeight: 1.2 }}>01</Text>
+          <Box style={{ flex: 1, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>置信度门控</Text>
+            <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.45, marginTop: 4 }}>4 路推理读不确定性，低置信区不硬猜。</Text>
+            <Text style={{ fontSize: 15, color: '#3D7BD9', marginTop: 4 }}>效果：压住不确定区的确定错色</Text>
+          </Box>
+        </Box>
+        <Box style={{ width: 560, flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', width: 50, lineHeight: 1.2 }}>02</Text>
+          <Box style={{ flex: 1, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>暗部补色</Text>
+            <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.45, marginTop: 4 }}>按亮度递减放大彩度，深色衣物不再发黑。</Text>
+            <Text style={{ fontSize: 15, color: '#3D7BD9', marginTop: 4 }}>效果：暗部 C* +10~44%</Text>
+          </Box>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 40, height: 112 }}>
+        <Box style={{ width: 560, flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', width: 50, lineHeight: 1.2 }}>03</Text>
+          <Box style={{ flex: 1, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>高光中性化</Text>
+            <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.45, marginTop: 4 }}>压高光区色度并按面积自适应，修白平衡。</Text>
+            <Text style={{ fontSize: 15, color: '#3D7BD9', marginTop: 4 }}>效果：高光假色 −16~40%</Text>
+          </Box>
+        </Box>
+        <Box style={{ width: 560, flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', width: 50, lineHeight: 1.2 }}>04</Text>
+          <Box style={{ flex: 1, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>人脸解析约束</Text>
+            <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.45, marginTop: 4 }}>分割皮肤 / 唇并把色相旋向先验值。</Text>
+            <Text style={{ fontSize: 15, color: '#3D7BD9', marginTop: 4 }}>效果：贡献 Δ 0.01~0.17，备用件</Text>
+          </Box>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 40, height: 112 }}>
+        <Box style={{ width: 560, flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', width: 50, lineHeight: 1.2 }}>05</Text>
+          <Box style={{ flex: 1, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>皮肤彩度补偿</Text>
+            <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.45, marginTop: 4 }}>以门控前 ab 为基准补回肤色，最多 ×1.8。</Text>
+            <Text style={{ fontSize: 15, color: '#3D7BD9', marginTop: 4 }}>效果：s3 肤色 17.52 → 23.87</Text>
+          </Box>
+        </Box>
+        <Box style={{ width: 560, flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', width: 50, lineHeight: 1.2 }}>06</Text>
+          <Box style={{ flex: 1, flexDirection: 'column' }}>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>修复混合</Text>
+            <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.45, marginTop: 4 }}>GFPGAN 与原图按 0.85 混合，保留颗粒。</Text>
+            <Text style={{ fontSize: 15, color: '#3D7BD9', marginTop: 4 }}>效果：保留 15% 颗粒，清晰度 −12%</Text>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 10, height: 52, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF' }}>六项开关叠加为 --preset best；关闭全部（--preset none）时与上游原版逐像素一致（maxdiff=0）。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片修复与上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>11</Text>
+  </Box>
+</Slide>

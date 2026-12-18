@@ -1,0 +1,57 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>03 实验与结果</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>消融阶梯：每加一项优化，彩度如何变化</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+    <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>A0 上游原版 → A6 最优档，每档只比上一档多一个开关；指标为 Lab 彩度 C*（全图越低越干净，暗部越高越有实色）。</Text>
+
+    <Box style={{ flexDirection: 'row', gap: 24, marginTop: 10 }}>
+      <Box style={{ width: 690, height: 390, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, padding: 10 }}>
+        <Chart
+          style={{ width: 668, height: 368 }}
+          chartType='lineChart'
+          title='消融阶梯 A0–A6 · Lab 彩度 C*'
+          titleColor='#0E3F8C'
+          showLegend={true}
+          showDataLabels={false}
+          legendColor='#4A5568'
+          axisColor='#8B97A8'
+          colors={['#1E4FA8', '#3D7BD9', '#FFC107']}
+          background='#FFFFFF'
+          data={[
+            ['档位', 's1 全图 C*', 's2 全图 C*', 's1 暗部 C*'],
+            ['A0 上游', 16.40, 12.78, 13.75],
+            ['A1 零优化', 16.40, 12.78, 13.75],
+            ['A2 暗部补色', 17.23, 13.08, 14.91],
+            ['A3 高光中性化', 16.03, 11.03, 14.85],
+            ['A4 置信度门控', 14.73, 9.79, 16.20],
+            ['A5 人脸解析', 14.72, 9.76, 16.18],
+            ['A6 皮肤补偿', 14.65, 9.84, 16.08],
+          ]}
+        />
+      </Box>
+
+      <Box style={{ width: 446, height: 390, background: '#F0F5FC', borderRadius: 8, flexDirection: 'column', padding: 20 }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#0E3F8C' }}>怎么读这张图</Text>
+        <Box style={{ width: 48, height: 3, background: '#1E4FA8', marginTop: 8 }} />
+        <Box style={{ flexDirection: 'column', gap: 10, marginTop: 14 }}>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}>· 全图 C* 降 = 白墙天空的假色被压掉；暗部 C* 升 = 深色衣物补出实色。</Text>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}>· A2 暗部 13.75 → 14.91，是唯一纯正向的开关。</Text>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}>· A3 全图再降 1.2，暗部却回落到 14.85：收益最大也最猛。</Text>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}>· A4 门控把全图压到 14.73、暗部顶到 16.20，代价是 s3 皮肤 C* 由 27.77 跌到 17.52。</Text>
+          <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.55 }}>· A6 把皮肤补回 23.87，但未追平；A5 人脸解析 Δ ≤ 0.17，接近噪声。</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 12, height: 50, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 18, color: '#FFFFFF' }}>A1 与 A0 逐像素一致（maxdiff = 0）：所有差异都来自优化本身，不来自代码重写。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片修复与上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>15</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,11 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7F9FC', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', left: 0, top: 236, width: 1280, flexDirection: 'column', alignItems: 'center' }}>
+    <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 3 }}>智能媒体技术基础课程大作业</Text>
+    <Text style={{ fontSize: 92, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.2, marginTop: 18 }}>谢谢观看</Text>
+    <Text style={{ fontSize: 22, fontFamily: 'Times New Roman', color: '#4A5568', letterSpacing: 1, marginTop: 10 }}>Old Photo Restoration &amp; Colorization</Text>
+    <Box style={{ width: 120, height: 4, background: '#1E4FA8', marginTop: 30 }} />
+    <Text style={{ fontSize: 24, color: '#1A2230', marginTop: 26 }}>欢迎提问与指正</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 44 }}>B 组　|　2026 年 12 月　|　6 张公版历史照片 · 修复 → 上色</Text>
+  </Box>
+</Slide>

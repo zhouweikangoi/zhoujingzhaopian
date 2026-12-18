@@ -1,0 +1,14 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7F9FC', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', left: 80, top: 112, width: 1000, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 160, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>02</Text>
+    <Text style={{ fontSize: 54, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.2, marginTop: 20 }}>技术方案</Text>
+    <Box style={{ width: 96, height: 4, background: '#1E4FA8', marginTop: 26 }} />
+    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6, marginTop: 24 }}>本部分介绍两阶段管线的组成，以及我们加入的六项优化。</Text>
+    <Box style={{ flexDirection: 'column', gap: 10, marginTop: 16 }}>
+      <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>· 两阶段：GFPGAN 人脸修复 → DDColor 上色</Text>
+      <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>· 六项优化：门控 / 暗部补色 / 高光中性化 / 人脸解析 / 皮肤补偿 / 修复混合</Text>
+      <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>· 开关三态语义与默认最优档 --preset best</Text>
+    </Box>
+  </Box>
+</Slide>

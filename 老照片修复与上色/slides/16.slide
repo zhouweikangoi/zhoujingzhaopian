@@ -1,0 +1,63 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>04 问题与展望</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>问题与解决：五个坑与对应的解法</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+    <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 12 }}>每一条都经实测确认根因，并留下可复查的 E 编号。</Text>
+
+    <Table
+      style={{ width: 1160, height: 400, marginTop: 12 }}
+      defaultTextStyle={{ fontSize: 16, color: '#1A2230', textAlign: 'left' }}
+      defaultParagraphStyle={{ textAlign: 'left', lineHeight: 1.3 }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+      cells={[
+        [
+          { text: '编号', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17, textAlign: 'center' }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '问题现象', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '根因', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '解法与依据', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0E3F8C' } } }
+        ],
+        [
+          { text: '01', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '白墙天空泛黄、过曝皮肤假色', textStyle: { bold: true, color: '#0E3F8C' } },
+          '高光区被一并上色，高调图 66% 面积都在染色',
+          '高光中性化：高光压到 35%，并按高光面积线性减弱（E049）'
+        ],
+        [
+          { text: '02', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '深色衣物上完色仍是黑的', textStyle: { bold: true, color: '#0E3F8C' } },
+          'L 32~64 区间彩度太低，视觉上读不出颜色',
+          '暗部补色：保色相、只放大暗部彩度，系数 1.4（E023）'
+        ],
+        [
+          { text: '03', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '双人照肤色偏灰、彩度掉 40%', textStyle: { bold: true, color: '#0E3F8C' } },
+          '置信度门控在低置信区主动收缩彩度',
+          '皮肤补偿：以门控前那一路 ab 为基准定向补回（E049c）'
+        ],
+        [
+          { text: '04', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '消融做不了，各档输出 md5 相同', textStyle: { bold: true, color: '#0E3F8C' } },
+          'store_true 加“等于默认值”判断，best 档关不掉单开关',
+          '参数改三态语义：None / 显式值 / 显式关（E050）'
+        ],
+        [
+          { text: '05', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          { text: '修复后人脸塑料感、像蜡像', textStyle: { bold: true, color: '#0E3F8C' } },
+          'GFPGAN 增强过度，皮肤纹理被抹平',
+          '修复混合 A = 0.85，保留 15% 原始颗粒（E038）'
+        ]
+      ]}
+    />
+
+    <Box style={{ marginTop: 14, height: 50, background: '#E8EFF8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 18, color: '#0E3F8C' }}>原则：先量化再动手，改完必回归——开关全关时必须与上游逐像素一致。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片修复与上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>16</Text>
+  </Box>
+</Slide>

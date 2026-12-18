@@ -1,0 +1,67 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>03 实验与结果</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>6 张素材全部一次跑通</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+    <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10 }}>统一命令：restore_photo.py 照片 --stage all --preset best --force</Text>
+
+    <Box style={{ flexDirection: 'column', gap: 16, marginTop: 10 }}>
+      <Box style={{ flexDirection: 'row', gap: 28 }}>
+        <Box style={{ width: 368, height: 188, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, flexDirection: 'column' }}>
+          <Image src="assets/color_bund1930.jpg" style={{ width: 366, height: 148, objectFit: 'cover' }} />
+          <Box style={{ height: 38, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>上海外滩全景</Text>
+            <Text style={{ fontSize: 14, color: '#1E4FA8' }}>23s · OK</Text>
+          </Box>
+        </Box>
+        <Box style={{ width: 368, height: 188, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, flexDirection: 'column' }}>
+          <Image src="assets/color_bund1930s.jpg" style={{ width: 366, height: 148, objectFit: 'cover' }} />
+          <Box style={{ height: 38, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>上海外滩街景</Text>
+            <Text style={{ fontSize: 14, color: '#1E4FA8' }}>22s · OK</Text>
+          </Box>
+        </Box>
+        <Box style={{ width: 368, height: 188, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, flexDirection: 'column' }}>
+          <Image src="assets/color_nanking.jpg" style={{ width: 366, height: 148, objectFit: 'cover' }} />
+          <Box style={{ height: 38, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>南京路街景</Text>
+            <Text style={{ fontSize: 14, color: '#1E4FA8' }}>25s · OK</Text>
+          </Box>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 28 }}>
+        <Box style={{ width: 368, height: 188, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, flexDirection: 'column' }}>
+          <Image src="assets/color_nanking_street.jpg" style={{ width: 366, height: 148, objectFit: 'cover' }} />
+          <Box style={{ height: 38, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>南京路店铺街景</Text>
+            <Text style={{ fontSize: 14, color: '#1E4FA8' }}>23s · OK</Text>
+          </Box>
+        </Box>
+        <Box style={{ width: 368, height: 188, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, flexDirection: 'column' }}>
+          <Image src="assets/color_metropole.jpg" style={{ width: 366, height: 148, objectFit: 'cover' }} />
+          <Box style={{ height: 38, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>Metropole 酒店</Text>
+            <Text style={{ fontSize: 14, color: '#1E4FA8' }}>24s · OK</Text>
+          </Box>
+        </Box>
+        <Box style={{ width: 368, height: 188, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, flexDirection: 'column' }}>
+          <Image src="assets/thumb_woman.jpg" style={{ width: 366, height: 148, objectFit: 'cover' }} />
+          <Box style={{ height: 38, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>绸衫女子</Text>
+            <Text style={{ fontSize: 14, color: '#1E4FA8' }}>24s · OK</Text>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 14, height: 52, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF' }}>6 / 6 成功，0 次回退；单张 22–25 秒，批处理总耗时约 2 分钟。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片修复与上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>11</Text>
+  </Box>
+</Slide>

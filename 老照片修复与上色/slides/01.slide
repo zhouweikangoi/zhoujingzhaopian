@@ -1,0 +1,13 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#1E4FA8' }} />
+  <Image src="assets/color_woman.jpg" style={{ position: 'absolute', right: 0, top: 10, width: 500, height: 710, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', left: 80, top: 120, width: 640, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>智能媒体技术基础课程大作业</Text>
+    <Text style={{ fontSize: 74, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.2, marginTop: 26 }}>老照片修复与上色</Text>
+    <Text style={{ fontSize: 22, fontFamily: 'Times New Roman', color: '#4A5568', letterSpacing: 1, marginTop: 14 }}>Old Photo Restoration &amp; Colorization</Text>
+    <Box style={{ width: 120, height: 4, background: '#1E4FA8', marginTop: 30 }} />
+    <Text style={{ fontSize: 27, color: '#1A2230', lineHeight: 1.4, marginTop: 26 }}>基于 GFPGAN 与 DDColor 的六项管线优化</Text>
+    <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 64 }}>汇报人：B 组　|　2026 年 12 月</Text>
+  </Box>
+  <Text style={{ position: 'absolute', left: 80, top: 640, fontSize: 15, color: '#4A5568' }}>6 张公版历史照片 · 修复 → 上色 · 单张 22–25 秒</Text>
+</Slide>

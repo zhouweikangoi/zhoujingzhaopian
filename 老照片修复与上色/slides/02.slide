@@ -1,0 +1,43 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 0, top: 10, width: 380, height: 710, background: '#0E3F8C', flexDirection: 'column', padding: '0 0 0 60px', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 60, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.2 }}>目录</Text>
+    <Text style={{ fontSize: 20, fontFamily: 'Arial', color: '#9DB8E8', letterSpacing: 4, marginTop: 12 }}>CONTENTS</Text>
+    <Box style={{ width: 64, height: 4, background: '#3D7BD9', marginTop: 30 }} />
+    <Text style={{ fontSize: 17, color: '#C3D3EE', marginTop: 30, lineHeight: 1.6 }}>老照片修复与上色<br />课程大作业汇报</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 450, top: 96, width: 770, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', gap: 24, height: 140, alignItems: 'flex-start', borderBottom: '1px solid #E5E7EB', paddingTop: 16 }}>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', width: 86, lineHeight: 1.1 }}>01</Text>
+      <Box style={{ flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>选题与素材</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>研究背景：老照片上色的三类典型问题</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>6 张公版素材与授权 · 实验环境配置</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 24, height: 140, alignItems: 'flex-start', borderBottom: '1px solid #E5E7EB', paddingTop: 16 }}>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', width: 86, lineHeight: 1.1 }}>02</Text>
+      <Box style={{ flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>技术方案</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>两阶段管线：GFPGAN 修复 → DDColor 上色</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>六项针对性优化开关</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 24, height: 140, alignItems: 'flex-start', borderBottom: '1px solid #E5E7EB', paddingTop: 16 }}>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', width: 86, lineHeight: 1.1 }}>03</Text>
+      <Box style={{ flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>实验与结果</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>6 张全部跑通 · 原图 / 修复 / 上色三态对比</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>消融实验 A0–A6 · 上游原版 vs 本版最优档</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 24, height: 140, alignItems: 'flex-start', paddingTop: 16 }}>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', width: 86, lineHeight: 1.1 }}>04</Text>
+      <Box style={{ flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25 }}>问题与展望</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>遇到的五个问题及解决过程</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.45 }}>结论、已知局限与下一步工作</Text>
+      </Box>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,76 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>01 选题与素材</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>素材：6 张公版历史照片</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+    <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 12 }}>全部来自 Wikimedia Commons，Public domain，真黑白、无水印、年代地点可查</Text>
+
+    <Table
+      style={{ width: 1160, height: 392, marginTop: 12 }}
+      defaultTextStyle={{ fontSize: 18, color: '#1A2230', textAlign: 'left' }}
+      defaultParagraphStyle={{ textAlign: 'left', lineHeight: 1.25 }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+      cells={[
+        [
+          { text: '序号', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18, textAlign: 'center' }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '素材内容', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '年代', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18, textAlign: 'center' }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '来源', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#0E3F8C' } } },
+          { text: '授权', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#0E3F8C' } } }
+        ],
+        [
+          { text: '01', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          '上海外滩全景（有轨电车）',
+          { text: '1930', textStyle: { textAlign: 'center' } },
+          'Wikimedia Commons',
+          'Public domain'
+        ],
+        [
+          { text: '02', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          '上海外滩街景（电车、遮阳篷）',
+          { text: '1930s', textStyle: { textAlign: 'center' } },
+          'Wikimedia Commons',
+          'Public domain'
+        ],
+        [
+          { text: '03', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          '上海南京路街景',
+          { text: '约 1930', textStyle: { textAlign: 'center' } },
+          'Wikimedia Commons',
+          'Public domain'
+        ],
+        [
+          { text: '04', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          '上海南京路店铺街景',
+          { text: '1930s', textStyle: { textAlign: 'center' } },
+          'Wikimedia Commons',
+          'Public domain'
+        ],
+        [
+          { text: '05', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          'Metropole 酒店施工街景',
+          { text: '1930-09-15', textStyle: { textAlign: 'center' } },
+          'Wikimedia Commons',
+          'Public domain'
+        ],
+        [
+          { text: '06', textStyle: { color: '#1E4FA8', bold: true, textAlign: 'center' } },
+          '绸衫女子（普通人像）',
+          { text: '1920s', textStyle: { textAlign: 'center' } },
+          'Wikimedia Commons',
+          'Public domain'
+        ]
+      ]}
+    />
+
+    <Box style={{ marginTop: 14, height: 52, background: '#E8EFF8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 19, color: '#0E3F8C' }}>筛选标准：真黑白、无水印、年代地点可查、建筑街景为主 + 1 张普通人像 → 最终 5 张街景 + 1 张人像。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片修复与上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>05</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,9 @@
+manifest items 382
+[50/382] 16s last=noise4.6+jpg81
+[100/382] 37s last=fade0.85
+[150/382] 57s last=fade0.73+blur0.8+jpg45
+[200/382] 79s last=blur0.8+low0.77+jpg76
+[250/382] 99s last=blur0.6+low0.54+jpg59
+[300/382] 120s last=blur1.3+noise6.0
+[350/382] 142s last=fade0.85+gam0.94+blur0.6+jpg58
+done 382 155s

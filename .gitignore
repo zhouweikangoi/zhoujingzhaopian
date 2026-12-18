@@ -31,3 +31,26 @@ models/torch_hub/
 models/gsplat/
 models/hf-3d/
 _e_rules/
+
+# E05x 实验/训练/盲评：代码、结果 JSON、日志与最终权重入库；大数据与中间产物不入
+!output/refiner/
+output/refiner/data/
+output/refiner/packed/
+output/refiner/raw/
+output/refiner/test_gray/
+output/refiner/gt_sheets/
+output/refiner/gt_dbg/
+output/refiner/hist_out/
+output/refiner/*.pt
+!output/refiner/refiner_best.pt
+!output/refiner/refiner_v6.pt
+!output/refiner/*.log
+!output/order_ab3/
+output/order_ab3/orig/
+output/order_ab3/direct/
+output/order_ab3/direct_flip/
+output/order_ab3/restore_first/
+output/order_ab3/restore_flip/
+!output/order_ab3/*.log
+!output/blind_ab/
+output/blind_ab/deploy/

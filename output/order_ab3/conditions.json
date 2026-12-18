@@ -1,0 +1,566 @@
+{
+  "photos": [
+    {
+      "name": "p01_woman_1920s",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg"
+    },
+    {
+      "name": "p02_1925",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg"
+    },
+    {
+      "name": "p03_1920_01",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg"
+    },
+    {
+      "name": "p04_1920_02",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg"
+    },
+    {
+      "name": "p05_1936",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg"
+    },
+    {
+      "name": "p06_cropped_pair",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg"
+    },
+    {
+      "name": "p07_chongqing_group",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg"
+    },
+    {
+      "name": "p08_li_min",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg"
+    },
+    {
+      "name": "p09_he_zizhen",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg"
+    },
+    {
+      "name": "p10_leaving_yanan",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg"
+    }
+  ],
+  "degrades": [
+    {
+      "kind": "orig",
+      "desc": "原图（无退化）"
+    },
+    {
+      "kind": "blur12",
+      "desc": "轻模糊 σ=1.2"
+    },
+    {
+      "kind": "blur22",
+      "desc": "中模糊 σ=2.2"
+    },
+    {
+      "kind": "jpeg22",
+      "desc": "JPEG 质量 22 重压缩"
+    },
+    {
+      "kind": "lowres50",
+      "desc": "低清：短边 50% 下采样再放大"
+    },
+    {
+      "kind": "fade",
+      "desc": "褪色：对比度 ×0.70 + 黑位 +26"
+    },
+    {
+      "kind": "noise12",
+      "desc": "颗粒/噪声：高斯 σ=12"
+    }
+  ],
+  "conditions": [
+    {
+      "cond": "p01_woman_1920s__orig",
+      "photo": "p01_woman_1920s",
+      "degrade": "orig",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg",
+      "size": "1172x1800"
+    },
+    {
+      "cond": "p01_woman_1920s__blur12",
+      "photo": "p01_woman_1920s",
+      "degrade": "blur12",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg",
+      "size": "1172x1800"
+    },
+    {
+      "cond": "p01_woman_1920s__blur22",
+      "photo": "p01_woman_1920s",
+      "degrade": "blur22",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg",
+      "size": "1172x1800"
+    },
+    {
+      "cond": "p01_woman_1920s__jpeg22",
+      "photo": "p01_woman_1920s",
+      "degrade": "jpeg22",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg",
+      "size": "1172x1800"
+    },
+    {
+      "cond": "p01_woman_1920s__lowres50",
+      "photo": "p01_woman_1920s",
+      "degrade": "lowres50",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg",
+      "size": "1172x1800"
+    },
+    {
+      "cond": "p01_woman_1920s__fade",
+      "photo": "p01_woman_1920s",
+      "degrade": "fade",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg",
+      "size": "1172x1800"
+    },
+    {
+      "cond": "p01_woman_1920s__noise12",
+      "photo": "p01_woman_1920s",
+      "degrade": "noise12",
+      "source": "assets/photos/coursework/woman_pongee_1920s.jpg",
+      "size": "1172x1800"
+    },
+    {
+      "cond": "p02_1925__orig",
+      "photo": "p02_1925",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg",
+      "size": "300x414"
+    },
+    {
+      "cond": "p02_1925__blur12",
+      "photo": "p02_1925",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg",
+      "size": "300x414"
+    },
+    {
+      "cond": "p02_1925__blur22",
+      "photo": "p02_1925",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg",
+      "size": "300x414"
+    },
+    {
+      "cond": "p02_1925__jpeg22",
+      "photo": "p02_1925",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg",
+      "size": "300x414"
+    },
+    {
+      "cond": "p02_1925__lowres50",
+      "photo": "p02_1925",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg",
+      "size": "300x414"
+    },
+    {
+      "cond": "p02_1925__fade",
+      "photo": "p02_1925",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg",
+      "size": "300x414"
+    },
+    {
+      "cond": "p02_1925__noise12",
+      "photo": "p02_1925",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Mao_1925_jpg.jpg",
+      "size": "300x414"
+    },
+    {
+      "cond": "p03_1920_01__orig",
+      "photo": "p03_1920_01",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg",
+      "size": "336x438"
+    },
+    {
+      "cond": "p03_1920_01__blur12",
+      "photo": "p03_1920_01",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg",
+      "size": "336x438"
+    },
+    {
+      "cond": "p03_1920_01__blur22",
+      "photo": "p03_1920_01",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg",
+      "size": "336x438"
+    },
+    {
+      "cond": "p03_1920_01__jpeg22",
+      "photo": "p03_1920_01",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg",
+      "size": "336x438"
+    },
+    {
+      "cond": "p03_1920_01__lowres50",
+      "photo": "p03_1920_01",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg",
+      "size": "336x438"
+    },
+    {
+      "cond": "p03_1920_01__fade",
+      "photo": "p03_1920_01",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg",
+      "size": "336x438"
+    },
+    {
+      "cond": "p03_1920_01__noise12",
+      "photo": "p03_1920_01",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_01_jpg.jpg",
+      "size": "336x438"
+    },
+    {
+      "cond": "p04_1920_02__orig",
+      "photo": "p04_1920_02",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg",
+      "size": "757x862"
+    },
+    {
+      "cond": "p04_1920_02__blur12",
+      "photo": "p04_1920_02",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg",
+      "size": "757x862"
+    },
+    {
+      "cond": "p04_1920_02__blur22",
+      "photo": "p04_1920_02",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg",
+      "size": "757x862"
+    },
+    {
+      "cond": "p04_1920_02__jpeg22",
+      "photo": "p04_1920_02",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg",
+      "size": "757x862"
+    },
+    {
+      "cond": "p04_1920_02__lowres50",
+      "photo": "p04_1920_02",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg",
+      "size": "757x862"
+    },
+    {
+      "cond": "p04_1920_02__fade",
+      "photo": "p04_1920_02",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg",
+      "size": "757x862"
+    },
+    {
+      "cond": "p04_1920_02__noise12",
+      "photo": "p04_1920_02",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1920_02_jpg.jpg",
+      "size": "757x862"
+    },
+    {
+      "cond": "p05_1936__orig",
+      "photo": "p05_1936",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg",
+      "size": "640x698"
+    },
+    {
+      "cond": "p05_1936__blur12",
+      "photo": "p05_1936",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg",
+      "size": "640x698"
+    },
+    {
+      "cond": "p05_1936__blur22",
+      "photo": "p05_1936",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg",
+      "size": "640x698"
+    },
+    {
+      "cond": "p05_1936__jpeg22",
+      "photo": "p05_1936",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg",
+      "size": "640x698"
+    },
+    {
+      "cond": "p05_1936__lowres50",
+      "photo": "p05_1936",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg",
+      "size": "640x698"
+    },
+    {
+      "cond": "p05_1936__fade",
+      "photo": "p05_1936",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg",
+      "size": "640x698"
+    },
+    {
+      "cond": "p05_1936__noise12",
+      "photo": "p05_1936",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_1936_jpg.jpg",
+      "size": "640x698"
+    },
+    {
+      "cond": "p06_cropped_pair__orig",
+      "photo": "p06_cropped_pair",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg",
+      "size": "1018x1037"
+    },
+    {
+      "cond": "p06_cropped_pair__blur12",
+      "photo": "p06_cropped_pair",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg",
+      "size": "1018x1037"
+    },
+    {
+      "cond": "p06_cropped_pair__blur22",
+      "photo": "p06_cropped_pair",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg",
+      "size": "1018x1037"
+    },
+    {
+      "cond": "p06_cropped_pair__jpeg22",
+      "photo": "p06_cropped_pair",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg",
+      "size": "1018x1037"
+    },
+    {
+      "cond": "p06_cropped_pair__lowres50",
+      "photo": "p06_cropped_pair",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg",
+      "size": "1018x1037"
+    },
+    {
+      "cond": "p06_cropped_pair__fade",
+      "photo": "p06_cropped_pair",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg",
+      "size": "1018x1037"
+    },
+    {
+      "cond": "p06_cropped_pair__noise12",
+      "photo": "p06_cropped_pair",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Chiang_Kai_shek_and_Mao_Zedong_cropped_jpg.jpg",
+      "size": "1018x1037"
+    },
+    {
+      "cond": "p07_chongqing_group__orig",
+      "photo": "p07_chongqing_group",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg",
+      "size": "1500x1009"
+    },
+    {
+      "cond": "p07_chongqing_group__blur12",
+      "photo": "p07_chongqing_group",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg",
+      "size": "1500x1009"
+    },
+    {
+      "cond": "p07_chongqing_group__blur22",
+      "photo": "p07_chongqing_group",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg",
+      "size": "1500x1009"
+    },
+    {
+      "cond": "p07_chongqing_group__jpeg22",
+      "photo": "p07_chongqing_group",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg",
+      "size": "1500x1009"
+    },
+    {
+      "cond": "p07_chongqing_group__lowres50",
+      "photo": "p07_chongqing_group",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg",
+      "size": "1500x1009"
+    },
+    {
+      "cond": "p07_chongqing_group__fade",
+      "photo": "p07_chongqing_group",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg",
+      "size": "1500x1009"
+    },
+    {
+      "cond": "p07_chongqing_group__noise12",
+      "photo": "p07_chongqing_group",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_before_going_to_Chongqing_jpg.jpg",
+      "size": "1500x1009"
+    },
+    {
+      "cond": "p08_li_min__orig",
+      "photo": "p08_li_min",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg",
+      "size": "400x263"
+    },
+    {
+      "cond": "p08_li_min__blur12",
+      "photo": "p08_li_min",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg",
+      "size": "400x263"
+    },
+    {
+      "cond": "p08_li_min__blur22",
+      "photo": "p08_li_min",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg",
+      "size": "400x263"
+    },
+    {
+      "cond": "p08_li_min__jpeg22",
+      "photo": "p08_li_min",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg",
+      "size": "400x263"
+    },
+    {
+      "cond": "p08_li_min__lowres50",
+      "photo": "p08_li_min",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg",
+      "size": "400x263"
+    },
+    {
+      "cond": "p08_li_min__fade",
+      "photo": "p08_li_min",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg",
+      "size": "400x263"
+    },
+    {
+      "cond": "p08_li_min__noise12",
+      "photo": "p08_li_min",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Li_Min_jpg.jpg",
+      "size": "400x263"
+    },
+    {
+      "cond": "p09_he_zizhen__orig",
+      "photo": "p09_he_zizhen",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg",
+      "size": "141x215"
+    },
+    {
+      "cond": "p09_he_zizhen__blur12",
+      "photo": "p09_he_zizhen",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg",
+      "size": "141x215"
+    },
+    {
+      "cond": "p09_he_zizhen__blur22",
+      "photo": "p09_he_zizhen",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg",
+      "size": "141x215"
+    },
+    {
+      "cond": "p09_he_zizhen__jpeg22",
+      "photo": "p09_he_zizhen",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg",
+      "size": "141x215"
+    },
+    {
+      "cond": "p09_he_zizhen__lowres50",
+      "photo": "p09_he_zizhen",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg",
+      "size": "141x215"
+    },
+    {
+      "cond": "p09_he_zizhen__fade",
+      "photo": "p09_he_zizhen",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg",
+      "size": "141x215"
+    },
+    {
+      "cond": "p09_he_zizhen__noise12",
+      "photo": "p09_he_zizhen",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_1936_Mao_and_third_wife_He_Zizhen_jpg.jpg",
+      "size": "141x215"
+    },
+    {
+      "cond": "p10_leaving_yanan__orig",
+      "photo": "p10_leaving_yanan",
+      "degrade": "orig",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg",
+      "size": "293x294"
+    },
+    {
+      "cond": "p10_leaving_yanan__blur12",
+      "photo": "p10_leaving_yanan",
+      "degrade": "blur12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg",
+      "size": "293x294"
+    },
+    {
+      "cond": "p10_leaving_yanan__blur22",
+      "photo": "p10_leaving_yanan",
+      "degrade": "blur22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg",
+      "size": "293x294"
+    },
+    {
+      "cond": "p10_leaving_yanan__jpeg22",
+      "photo": "p10_leaving_yanan",
+      "degrade": "jpeg22",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg",
+      "size": "293x294"
+    },
+    {
+      "cond": "p10_leaving_yanan__lowres50",
+      "photo": "p10_leaving_yanan",
+      "degrade": "lowres50",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg",
+      "size": "293x294"
+    },
+    {
+      "cond": "p10_leaving_yanan__fade",
+      "photo": "p10_leaving_yanan",
+      "degrade": "fade",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg",
+      "size": "293x294"
+    },
+    {
+      "cond": "p10_leaving_yanan__noise12",
+      "photo": "p10_leaving_yanan",
+      "degrade": "noise12",
+      "source": "assets/photos/commons/pd_Mao_Zedong_leaving_Yan_an_to_Chongqing_jpg.jpg",
+      "size": "293x294"
+    }
+  ]
+}

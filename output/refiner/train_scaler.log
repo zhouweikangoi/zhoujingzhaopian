@@ -1,0 +1,44 @@
+train (855, 4, 512, 512) val (101, 4, 512, 512) load 27.4s
+baseline val L1 (raw DDColor) = 9.6486
+params 934497
+ep 001/40 train 8.7578 val 7.0291 *best
+ep 002/40 train 7.9892 val 7.0426
+ep 003/40 train 8.0726 val 6.9759 *best
+ep 004/40 train 8.0271 val 6.9824
+ep 005/40 train 8.0789 val 7.0510
+ep 006/40 train 8.0665 val 7.0389
+ep 007/40 train 8.1089 val 6.9230 *best
+ep 008/40 train 8.0718 val 6.9216 *best
+ep 009/40 train 7.9588 val 6.9811
+ep 010/40 train 8.0254 val 7.0098
+ep 011/40 train 7.9696 val 6.8929 *best
+ep 012/40 train 7.8744 val 6.9662
+ep 013/40 train 7.9554 val 6.9688
+ep 014/40 train 7.9724 val 6.9277
+ep 015/40 train 7.9821 val 6.9228
+ep 016/40 train 7.9875 val 6.8835 *best
+ep 017/40 train 7.9918 val 6.9392
+ep 018/40 train 7.9004 val 6.9233
+ep 019/40 train 7.9439 val 6.8807 *best
+ep 020/40 train 7.9400 val 6.9088
+ep 021/40 train 7.8768 val 6.8748 *best
+ep 022/40 train 7.8596 val 6.8914
+ep 023/40 train 7.8937 val 6.8553 *best
+ep 024/40 train 7.8066 val 6.8796
+ep 025/40 train 7.8714 val 6.8816
+ep 026/40 train 7.9470 val 6.8217 *best
+ep 027/40 train 7.8815 val 6.8676
+ep 028/40 train 7.8622 val 6.8606
+ep 029/40 train 7.8627 val 6.8792
+ep 030/40 train 7.7758 val 6.8679
+ep 031/40 train 7.7956 val 6.8653
+ep 032/40 train 7.9075 val 6.8617
+ep 033/40 train 7.8871 val 6.8574
+ep 034/40 train 7.7195 val 6.8341
+ep 035/40 train 7.8634 val 6.8226
+ep 036/40 train 7.7808 val 6.8162 *best
+ep 037/40 train 7.8729 val 6.8293
+ep 038/40 train 7.8348 val 6.8333
+ep 039/40 train 7.8619 val 6.8116 *best
+ep 040/40 train 7.8383 val 6.8249
+done best 6.811634290336382 vs baseline 9.64863109588623

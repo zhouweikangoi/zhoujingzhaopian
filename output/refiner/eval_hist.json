@@ -1,0 +1,484 @@
+{
+ "summary": {
+  "C_all": {
+   "raw": 16.428,
+   "H": 14.091,
+   "R": 3.6390000000000007,
+   "p_R_vs_H": 0.001953125
+  },
+  "C_high": {
+   "raw": 20.029,
+   "H": 13.227,
+   "R": 2.3139999999999996,
+   "p_R_vs_H": 0.001953125
+  },
+  "C_shadow": {
+   "raw": 10.790000000000001,
+   "H": 13.136000000000001,
+   "R": 2.504,
+   "p_R_vs_H": 0.001953125
+  },
+  "colorfulness": {
+   "raw": 32.876,
+   "H": 28.169999999999998,
+   "R": 10.515,
+   "p_R_vs_H": 0.001953125
+  },
+  "flip_dab_all": {
+   "raw": 10.038,
+   "H": 9.440000000000001,
+   "R": 9.079,
+   "p_R_vs_H": 0.232421875
+  },
+  "skin_C": {
+   "raw": 25.194,
+   "H": 23.078,
+   "R": 6.746,
+   "p_R_vs_H": 0.001953125
+  },
+  "skin_hue_disp": {
+   "raw": 15.41,
+   "H": 7.6899999999999995,
+   "R": 33.720000000000006,
+   "p_R_vs_H": 0.001953125
+  },
+  "skin_hue_err": {
+   "raw": 17.5,
+   "H": 3.2700000000000005,
+   "R": 41.230000000000004,
+   "p_R_vs_H": 0.001953125
+  }
+ },
+ "per_image": {
+  "p01_woman_1920s": {
+   "size": "1172x1800",
+   "faces": 1,
+   "raw": {
+    "C_all": 17.89,
+    "C_high": 31.19,
+    "C_shadow": 11.83,
+    "colorfulness": 39.76,
+    "lapvar": 382.4,
+    "flip_dab_all": 15.29,
+    "skin_C": 26.28,
+    "skin_hue_deg": 77.4,
+    "skin_hue_err": 25.4,
+    "skin_hue_disp": 17.3,
+    "flip_dab_skin": 14.68
+   },
+   "H": {
+    "C_all": 12.94,
+    "C_high": 17.8,
+    "C_shadow": 11.41,
+    "colorfulness": 29.06,
+    "lapvar": 378.6,
+    "flip_dab_all": 11.05,
+    "skin_C": 23.08,
+    "skin_hue_deg": 52.7,
+    "skin_hue_err": 0.7,
+    "skin_hue_disp": 6.9,
+    "flip_dab_skin": 9.31
+   },
+   "R": {
+    "C_all": 3.95,
+    "C_high": 3.93,
+    "C_shadow": 2.4,
+    "colorfulness": 10.94,
+    "lapvar": 376.7,
+    "flip_dab_all": 9.97,
+    "skin_C": 6.31,
+    "skin_hue_deg": 106.3,
+    "skin_hue_err": 54.3,
+    "skin_hue_disp": 46.6,
+    "flip_dab_skin": 10.2
+   }
+  },
+  "p02_1925": {
+   "size": "300x414",
+   "faces": 1,
+   "raw": {
+    "C_all": 13.21,
+    "C_high": 15.09,
+    "C_shadow": 7.92,
+    "colorfulness": 27.73,
+    "lapvar": 188.8,
+    "flip_dab_all": 7.14,
+    "skin_C": 19.65,
+    "skin_hue_deg": 76.1,
+    "skin_hue_err": 24.1,
+    "skin_hue_disp": 13.9,
+    "flip_dab_skin": 6.52
+   },
+   "H": {
+    "C_all": 10.51,
+    "C_high": 9.62,
+    "C_shadow": 7.54,
+    "colorfulness": 26.02,
+    "lapvar": 187.0,
+    "flip_dab_all": 5.77,
+    "skin_C": 19.01,
+    "skin_hue_deg": 54.1,
+    "skin_hue_err": 2.1,
+    "skin_hue_disp": 5.3,
+    "flip_dab_skin": 8.2
+   },
+   "R": {
+    "C_all": 3.66,
+    "C_high": 1.52,
+    "C_shadow": 2.98,
+    "colorfulness": 10.04,
+    "lapvar": 188.0,
+    "flip_dab_all": 5.9,
+    "skin_C": 4.7,
+    "skin_hue_deg": 128.2,
+    "skin_hue_err": 76.2,
+    "skin_hue_disp": 51.7,
+    "flip_dab_skin": 10.04
+   }
+  },
+  "p03_1920_01": {
+   "size": "336x438",
+   "faces": 1,
+   "raw": {
+    "C_all": 18.12,
+    "C_high": 24.2,
+    "C_shadow": 12.33,
+    "colorfulness": 39.46,
+    "lapvar": 207.7,
+    "flip_dab_all": 8.15,
+    "skin_C": 20.9,
+    "skin_hue_deg": 74.5,
+    "skin_hue_err": 22.5,
+    "skin_hue_disp": 10.6,
+    "flip_dab_skin": 6.07
+   },
+   "H": {
+    "C_all": 16.31,
+    "C_high": 14.74,
+    "C_shadow": 17.56,
+    "colorfulness": 27.7,
+    "lapvar": 206.4,
+    "flip_dab_all": 8.59,
+    "skin_C": 20.76,
+    "skin_hue_deg": 54.9,
+    "skin_hue_err": 2.9,
+    "skin_hue_disp": 6.1,
+    "flip_dab_skin": 6.42
+   },
+   "R": {
+    "C_all": 2.06,
+    "C_high": 2.42,
+    "C_shadow": 1.23,
+    "colorfulness": 8.51,
+    "lapvar": 205.8,
+    "flip_dab_all": 8.63,
+    "skin_C": 5.86,
+    "skin_hue_deg": 86.8,
+    "skin_hue_err": 34.8,
+    "skin_hue_disp": 19.4,
+    "flip_dab_skin": 6.41
+   }
+  },
+  "p04_1920_02": {
+   "size": "757x862",
+   "faces": 2,
+   "raw": {
+    "C_all": 16.25,
+    "C_high": 19.63,
+    "C_shadow": 11.68,
+    "colorfulness": 32.03,
+    "lapvar": 82.0,
+    "flip_dab_all": 8.38,
+    "skin_C": 19.12,
+    "skin_hue_deg": 56.3,
+    "skin_hue_err": 4.3,
+    "skin_hue_disp": 20.4,
+    "flip_dab_skin": 5.54
+   },
+   "H": {
+    "C_all": 18.23,
+    "C_high": 16.82,
+    "C_shadow": 20.04,
+    "colorfulness": 33.89,
+    "lapvar": 85.5,
+    "flip_dab_all": 9.84,
+    "skin_C": 18.99,
+    "skin_hue_deg": 50.6,
+    "skin_hue_err": 1.4,
+    "skin_hue_disp": 10.8,
+    "flip_dab_skin": 5.08
+   },
+   "R": {
+    "C_all": 1.75,
+    "C_high": 1.81,
+    "C_shadow": 1.36,
+    "colorfulness": 5.05,
+    "lapvar": 78.5,
+    "flip_dab_all": 10.4,
+    "skin_C": 4.01,
+    "skin_hue_deg": 78.0,
+    "skin_hue_err": 26.0,
+    "skin_hue_disp": 26.6,
+    "flip_dab_skin": 6.69
+   }
+  },
+  "p05_1936": {
+   "size": "640x698",
+   "faces": 2,
+   "raw": {
+    "C_all": 14.05,
+    "C_high": 15.5,
+    "C_shadow": 7.64,
+    "colorfulness": 21.77,
+    "lapvar": 146.2,
+    "flip_dab_all": 5.64,
+    "skin_C": 17.67,
+    "skin_hue_deg": 86.9,
+    "skin_hue_err": 34.9,
+    "skin_hue_disp": 10.9,
+    "flip_dab_skin": 4.92
+   },
+   "H": {
+    "C_all": 10.34,
+    "C_high": 10.25,
+    "C_shadow": 8.92,
+    "colorfulness": 21.5,
+    "lapvar": 145.3,
+    "flip_dab_all": 6.67,
+    "skin_C": 16.56,
+    "skin_hue_deg": 61.1,
+    "skin_hue_err": 9.1,
+    "skin_hue_disp": 8.6,
+    "flip_dab_skin": 7.31
+   },
+   "R": {
+    "C_all": 1.84,
+    "C_high": 1.08,
+    "C_shadow": 2.2,
+    "colorfulness": 6.51,
+    "lapvar": 146.3,
+    "flip_dab_all": 6.75,
+    "skin_C": 3.07,
+    "skin_hue_deg": 155.6,
+    "skin_hue_err": 103.6,
+    "skin_hue_disp": 55.4,
+    "flip_dab_skin": 7.77
+   }
+  },
+  "p06_cropped_pair": {
+   "size": "1018x1037",
+   "faces": 3,
+   "raw": {
+    "C_all": 16.18,
+    "C_high": 16.12,
+    "C_shadow": 8.05,
+    "colorfulness": 29.94,
+    "lapvar": 108.1,
+    "flip_dab_all": 10.17,
+    "skin_C": 25.65,
+    "skin_hue_deg": 58.0,
+    "skin_hue_err": 6.0,
+    "skin_hue_disp": 16.9,
+    "flip_dab_skin": 23.35
+   },
+   "H": {
+    "C_all": 14.85,
+    "C_high": 13.32,
+    "C_shadow": 8.93,
+    "colorfulness": 28.27,
+    "lapvar": 107.4,
+    "flip_dab_all": 11.01,
+    "skin_C": 22.77,
+    "skin_hue_deg": 53.9,
+    "skin_hue_err": 1.9,
+    "skin_hue_disp": 6.8,
+    "flip_dab_skin": 20.79
+   },
+   "R": {
+    "C_all": 7.33,
+    "C_high": 3.05,
+    "C_shadow": 4.35,
+    "colorfulness": 18.48,
+    "lapvar": 107.7,
+    "flip_dab_all": 9.98,
+    "skin_C": 7.98,
+    "skin_hue_deg": 68.5,
+    "skin_hue_err": 16.5,
+    "skin_hue_disp": 21.8,
+    "flip_dab_skin": 16.78
+   }
+  },
+  "p07_chongqing_group": {
+   "size": "1500x1009",
+   "faces": 6,
+   "raw": {
+    "C_all": 21.99,
+    "C_high": 27.54,
+    "C_shadow": 11.16,
+    "colorfulness": 36.46,
+    "lapvar": 1165.4,
+    "flip_dab_all": 8.33,
+    "skin_C": 28.73,
+    "skin_hue_deg": 74.2,
+    "skin_hue_err": 22.2,
+    "skin_hue_disp": 10.7,
+    "flip_dab_skin": 10.87
+   },
+   "H": {
+    "C_all": 19.29,
+    "C_high": 20.23,
+    "C_shadow": 12.6,
+    "colorfulness": 33.3,
+    "lapvar": 1151.2,
+    "flip_dab_all": 8.57,
+    "skin_C": 26.33,
+    "skin_hue_deg": 54.3,
+    "skin_hue_err": 2.3,
+    "skin_hue_disp": 4.8,
+    "flip_dab_skin": 13.75
+   },
+   "R": {
+    "C_all": 7.96,
+    "C_high": 4.23,
+    "C_shadow": 4.56,
+    "colorfulness": 18.35,
+    "lapvar": 1153.5,
+    "flip_dab_all": 7.53,
+    "skin_C": 10.0,
+    "skin_hue_deg": 72.3,
+    "skin_hue_err": 20.3,
+    "skin_hue_disp": 18.0,
+    "flip_dab_skin": 9.74
+   }
+  },
+  "p08_li_min": {
+   "size": "400x263",
+   "faces": 2,
+   "raw": {
+    "C_all": 11.01,
+    "C_high": 9.56,
+    "C_shadow": 11.63,
+    "colorfulness": 26.87,
+    "lapvar": 564.2,
+    "flip_dab_all": 12.63,
+    "skin_C": 28.92,
+    "skin_hue_deg": 63.6,
+    "skin_hue_err": 11.6,
+    "skin_hue_disp": 23.0,
+    "flip_dab_skin": 31.07
+   },
+   "H": {
+    "C_all": 10.3,
+    "C_high": 6.45,
+    "C_shadow": 13.78,
+    "colorfulness": 22.82,
+    "lapvar": 561.2,
+    "flip_dab_all": 10.97,
+    "skin_C": 22.58,
+    "skin_hue_deg": 55.6,
+    "skin_hue_err": 3.6,
+    "skin_hue_disp": 9.6,
+    "flip_dab_skin": 22.47
+   },
+   "R": {
+    "C_all": 2.11,
+    "C_high": 1.72,
+    "C_shadow": 1.55,
+    "colorfulness": 7.49,
+    "lapvar": 565.1,
+    "flip_dab_all": 10.08,
+    "skin_C": 5.96,
+    "skin_hue_deg": 85.5,
+    "skin_hue_err": 33.5,
+    "skin_hue_disp": 34.3,
+    "flip_dab_skin": 20.97
+   }
+  },
+  "p09_he_zizhen": {
+   "size": "141x215",
+   "faces": 1,
+   "raw": {
+    "C_all": 17.55,
+    "C_high": 20.27,
+    "C_shadow": 14.63,
+    "colorfulness": 34.8,
+    "lapvar": 384.3,
+    "flip_dab_all": 7.34,
+    "skin_C": 25.3,
+    "skin_hue_deg": 65.5,
+    "skin_hue_err": 13.5,
+    "skin_hue_disp": 9.7,
+    "flip_dab_skin": 9.93
+   },
+   "H": {
+    "C_all": 13.88,
+    "C_high": 10.6,
+    "C_shadow": 15.58,
+    "colorfulness": 27.59,
+    "lapvar": 382.0,
+    "flip_dab_all": 6.48,
+    "skin_C": 24.46,
+    "skin_hue_deg": 57.0,
+    "skin_hue_err": 5.0,
+    "skin_hue_disp": 8.5,
+    "flip_dab_skin": 12.18
+   },
+   "R": {
+    "C_all": 2.6,
+    "C_high": 1.25,
+    "C_shadow": 2.31,
+    "colorfulness": 8.73,
+    "lapvar": 378.9,
+    "flip_dab_all": 6.45,
+    "skin_C": 10.32,
+    "skin_hue_deg": 76.8,
+    "skin_hue_err": 24.8,
+    "skin_hue_disp": 27.1,
+    "flip_dab_skin": 12.25
+   }
+  },
+  "p10_leaving_yanan": {
+   "size": "293x294",
+   "faces": 1,
+   "raw": {
+    "C_all": 18.03,
+    "C_high": 21.19,
+    "C_shadow": 11.03,
+    "colorfulness": 39.94,
+    "lapvar": 434.6,
+    "flip_dab_all": 17.31,
+    "skin_C": 39.72,
+    "skin_hue_deg": 62.5,
+    "skin_hue_err": 10.5,
+    "skin_hue_disp": 20.7,
+    "flip_dab_skin": 26.97
+   },
+   "H": {
+    "C_all": 14.26,
+    "C_high": 12.44,
+    "C_shadow": 15.0,
+    "colorfulness": 31.55,
+    "lapvar": 436.1,
+    "flip_dab_all": 15.45,
+    "skin_C": 36.24,
+    "skin_hue_deg": 55.7,
+    "skin_hue_err": 3.7,
+    "skin_hue_disp": 9.5,
+    "flip_dab_skin": 28.57
+   },
+   "R": {
+    "C_all": 3.13,
+    "C_high": 2.13,
+    "C_shadow": 2.1,
+    "colorfulness": 11.05,
+    "lapvar": 430.7,
+    "flip_dab_all": 15.1,
+    "skin_C": 9.25,
+    "skin_hue_deg": 74.3,
+    "skin_hue_err": 22.3,
+    "skin_hue_disp": 36.3,
+    "flip_dab_skin": 27.14
+   }
+  }
+ }
+}

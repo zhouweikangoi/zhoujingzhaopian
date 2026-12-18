@@ -1,0 +1,37 @@
+{
+ "baseline_H_l1": 8.9765625,
+ "baseline_crit": 31.920181388708464,
+ "best_val_crit": 22.97651939984194,
+ "params": 3730306,
+ "args": {
+  "epochs": 2,
+  "base": 64,
+  "bs": 16,
+  "crop": 256,
+  "lr": 0.001,
+  "crops_per_img": 2,
+  "init": null,
+  "out": "smoke_v6.pt",
+  "packed": true,
+  "amp": true,
+  "loss_chr": 2.5
+ },
+ "hist": [
+  {
+   "epoch": 1,
+   "train_loss": 32.28860427286023,
+   "val_l1_all": 7.002191373617342,
+   "val_l1_chr": 17.77574392340345,
+   "val_neu_C": 6.273729172916422,
+   "val_cr": 0.45443561261933385
+  },
+  {
+   "epoch": 2,
+   "train_loss": 30.098885081638798,
+   "val_l1_all": 6.760397844975538,
+   "val_l1_chr": 17.754322016474436,
+   "val_neu_C": 5.2221973833675035,
+   "val_cr": 0.40602685962329993
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+[
+ {
+  "pos": 0,
+  "cond": "p08_li_min__blur12",
+  "photo": "p08_li_min",
+  "degrade": "blur12",
+  "left_is": "A",
+  "faces_in": 2
+ },
+ {
+  "pos": 1,
+  "cond": "p04_1920_02__lowres50",
+  "photo": "p04_1920_02",
+  "degrade": "lowres50",
+  "left_is": "A",
+  "faces_in": 3
+ },
+ {
+  "pos": 2,
+  "cond": "p07_chongqing_group__blur12",
+  "photo": "p07_chongqing_group",
+  "degrade": "blur12",
+  "left_is": "A",
+  "faces_in": 8
+ },
+ {
+  "pos": 3,
+  "cond": "p02_1925__orig",
+  "photo": "p02_1925",
+  "degrade": "orig",
+  "left_is": "B",
+  "faces_in": 1
+ },
+ {
+  "pos": 4,
+  "cond": "p09_he_zizhen__lowres50",
+  "photo": "p09_he_zizhen",
+  "degrade": "lowres50",
+  "left_is": "B",
+  "faces_in": 1
+ },
+ {
+  "pos": 5,
+  "cond": "p09_he_zizhen__orig",
+  "photo": "p09_he_zizhen",
+  "degrade": "orig",
+  "left_is": "A",
+  "faces_in": 1
+ },
+ {
+  "pos": 6,
+  "cond": "p01_woman_1920s__blur12",
+  "photo": "p01_woman_1920s",
+  "degrade": "blur12",
+  "left_is": "A",
+  "faces_in": 2
+ },
+ {
+  "pos": 7,
+  "cond": "p09_he_zizhen__blur22",
+  "photo": "p09_he_zizhen",
+  "degrade": "blur22",
+  "left_is": "B",
+  "faces_in": 2
+ },
+ {
+  "pos": 8,
+  "cond": "p10_leaving_yanan__blur22",
+  "photo": "p10_leaving_yanan",
+  "degrade": "blur22",
+  "left_is": "B",
+  "faces_in": 1
+ },
+ {
+  "pos": 9,
+  "cond": "p06_cropped_pair__noise12",
+  "photo": "p06_cropped_pair",
+  "degrade": "noise12",
+  "left_is": "A",
+  "faces_in": 3
+ },
+ {
+  "pos": 10,
+  "cond": "p05_1936__lowres50",
+  "photo": "p05_1936",
+  "degrade": "lowres50",
+  "left_is": "B",
+  "faces_in": 3
+ },
+ {
+  "pos": 11,
+  "cond": "p04_1920_02__noise12",
+  "photo": "p04_1920_02",
+  "degrade": "noise12",
+  "left_is": "B",
+  "faces_in": 3
+ },
+ {
+  "pos": 12,
+  "cond": "p08_li_min__jpeg22",
+  "photo": "p08_li_min",
+  "degrade": "jpeg22",
+  "left_is": "B",
+  "faces_in": 2
+ },
+ {
+  "pos": 13,
+  "cond": "p05_1936__blur12",
+  "photo": "p05_1936",
+  "degrade": "blur12",
+  "left_is": "B",
+  "faces_in": 2
+ },
+ {
+  "pos": 14,
+  "cond": "p01_woman_1920s__fade",
+  "photo": "p01_woman_1920s",
+  "degrade": "fade",
+  "left_is": "A",
+  "faces_in": 1
+ },
+ {
+  "pos": 15,
+  "cond": "p06_cropped_pair__orig",
+  "photo": "p06_cropped_pair",
+  "degrade": "orig",
+  "left_is": "B",
+  "faces_in": 3
+ },
+ {
+  "pos": 16,
+  "cond": "p01_woman_1920s__blur22",
+  "photo": "p01_woman_1920s",
+  "degrade": "blur22",
+  "left_is": "B",
+  "faces_in": 1
+ }
+]

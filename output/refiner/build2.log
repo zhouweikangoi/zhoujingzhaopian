@@ -1,0 +1,16 @@
+manifest items 1060
+[400/1060] 11s last=blur0.7+low0.52+jpg80
+[450/1060] 51s last=fade0.76+gam1.23+noise1.8
+[500/1060] 92s last=fade0.91
+[550/1060] 133s last=fade0.68+noise6.0
+[600/1060] 173s last=noise4.0+jpg60
+[650/1060] 213s last=fade0.80+low0.75+jpg77
+[700/1060] 253s last=fade0.58+noise5.5
+[750/1060] 292s last=fade0.70+low0.55+jpg63
+[800/1060] 331s last=jpg56
+[850/1060] 369s last=fade0.59+blur0.8+jpg81
+[900/1060] 407s last=fade0.67+noise5.4
+[950/1060] 446s last=fade0.94+blur0.4
+[1000/1060] 484s last=gam0.90+blur0.6+noise4.6
+[1050/1060] 516s last=fade0.74+gam1.08+blur0.5
+done 1060 521s

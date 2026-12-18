@@ -1,0 +1,160 @@
+{
+ "codes": {
+  "rater1": "AB1RRRLLRRLLRLLLLRLL"
+ },
+ "rows": [
+  {
+   "cond": "p08_li_min__blur12",
+   "degrade": "blur12",
+   "faces": 2,
+   "A": 1,
+   "B": 0,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p04_1920_02__lowres50",
+   "degrade": "lowres50",
+   "faces": 3,
+   "A": 1,
+   "B": 0,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p07_chongqing_group__blur12",
+   "degrade": "blur12",
+   "faces": 8,
+   "A": 1,
+   "B": 0,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p02_1925__orig",
+   "degrade": "orig",
+   "faces": 1,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p09_he_zizhen__lowres50",
+   "degrade": "lowres50",
+   "faces": 1,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p09_he_zizhen__orig",
+   "degrade": "orig",
+   "faces": 1,
+   "A": 1,
+   "B": 0,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p01_woman_1920s__blur12",
+   "degrade": "blur12",
+   "faces": 2,
+   "A": 1,
+   "B": 0,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p09_he_zizhen__blur22",
+   "degrade": "blur22",
+   "faces": 2,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p10_leaving_yanan__blur22",
+   "degrade": "blur22",
+   "faces": 1,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p06_cropped_pair__noise12",
+   "degrade": "noise12",
+   "faces": 3,
+   "A": 1,
+   "B": 0,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p05_1936__lowres50",
+   "degrade": "lowres50",
+   "faces": 3,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p04_1920_02__noise12",
+   "degrade": "noise12",
+   "faces": 3,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p08_li_min__jpeg22",
+   "degrade": "jpeg22",
+   "faces": 2,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p05_1936__blur12",
+   "degrade": "blur12",
+   "faces": 2,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p01_woman_1920s__fade",
+   "degrade": "fade",
+   "faces": 1,
+   "A": 1,
+   "B": 0,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p06_cropped_pair__orig",
+   "degrade": "orig",
+   "faces": 3,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  },
+  {
+   "cond": "p01_woman_1920s__blur22",
+   "degrade": "blur22",
+   "faces": 1,
+   "A": 0,
+   "B": 1,
+   "N": 0,
+   "votes": 1
+  }
+ ]
+}

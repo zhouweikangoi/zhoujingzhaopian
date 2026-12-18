@@ -1,0 +1,31 @@
+train (855, 4, 512, 512) val (101, 4, 512, 512) load 27.3s
+baseline val: L1 9.6486 | chr 9.649 neu 14.065 cr 0.963 crit 34.362
+params 934497
+ep 001/40 train 15.0991 val_l1 7.170 chr 21.340 neu 0.635 cr 0.062 *best
+ep 002/40 train 13.4062 val_l1 7.193 chr 21.192 neu 0.885 cr 0.085
+ep 003/40 train 13.5084 val_l1 7.178 chr 21.519 neu 0.388 cr 0.051 *best
+ep 004/40 train 13.3734 val_l1 7.068 chr 20.905 neu 0.800 cr 0.110 *best
+ep 005/40 train 13.4015 val_l1 7.212 chr 21.255 neu 0.825 cr 0.068
+ep 006/40 train 13.3953 val_l1 7.226 chr 21.294 neu 0.839 cr 0.069
+ep 007/40 train 13.4805 val_l1 7.181 chr 21.289 neu 0.661 cr 0.063
+ep 008/40 train 13.4877 val_l1 7.086 chr 21.001 neu 0.676 cr 0.085 *best
+ep 009/40 train 13.2953 val_l1 7.072 chr 20.799 neu 0.851 cr 0.108 *best
+ep 010/40 train 13.5130 val_l1 7.227 chr 21.195 neu 0.900 cr 0.075
+ep 011/40 train 13.4553 val_l1 7.124 chr 21.114 neu 0.637 cr 0.081
+ep 012/40 train 13.2403 val_l1 7.107 chr 20.832 neu 0.979 cr 0.099
+ep 013/40 train 13.4343 val_l1 7.106 chr 20.836 neu 0.939 cr 0.108
+ep 014/40 train 13.3916 val_l1 7.079 chr 20.780 neu 0.912 cr 0.109
+ep 015/40 train 13.3468 val_l1 7.139 chr 21.002 neu 0.834 cr 0.089
+ep 016/40 train 13.3955 val_l1 7.036 chr 20.905 neu 0.593 cr 0.099 *best
+ep 017/40 train 13.3561 val_l1 7.053 chr 20.676 neu 0.956 cr 0.121
+ep 018/40 train 13.2506 val_l1 7.051 chr 20.775 neu 0.764 cr 0.107
+ep 019/40 train 13.2699 val_l1 7.013 chr 20.529 neu 0.985 cr 0.138
+ep 020/40 train 13.3271 val_l1 7.100 chr 20.752 neu 0.998 cr 0.109
+ep 021/40 train 13.2922 val_l1 7.095 chr 20.964 neu 0.738 cr 0.085
+ep 022/40 train 13.2640 val_l1 7.068 chr 20.631 neu 1.070 cr 0.122
+ep 023/40 train 13.2146 val_l1 7.020 chr 20.379 neu 1.218 cr 0.149
+ep 024/40 train 13.2304 val_l1 7.082 chr 20.916 neu 0.708 cr 0.098
+ep 025/40 train 13.1934 val_l1 7.064 chr 20.786 neu 0.810 cr 0.109
+ep 026/40 train 13.2655 val_l1 7.034 chr 20.545 neu 0.993 cr 0.132
+ep 027/40 train 13.2180 val_l1 7.060 chr 20.672 neu 0.946 cr 0.118
+ep 028/40 train 13.1709 val_l1 7.030 chr 20.641 neu 0.858 cr 0.118

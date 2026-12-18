@@ -1,0 +1,25 @@
+train (855, 6, 512, 512) val (101, 6, 512, 512) load 31.3s
+baseline val: H L1 8.9787 raw L1 9.6486 | H chr 19.426 neu 12.495 cr 0.804 crit 31.920
+warm-start from refiner_h.pt
+params 935362
+ep 001/20 train 29.6759 val_l1 6.767 chr 17.753 neu 5.142 cr 0.398 *best
+ep 002/20 train 29.0936 val_l1 6.688 chr 17.637 neu 4.963 cr 0.409 *best
+ep 003/20 train 29.3149 val_l1 6.700 chr 17.907 neu 4.585 cr 0.374 *best
+ep 004/20 train 29.1007 val_l1 6.665 chr 17.843 neu 4.680 cr 0.384
+ep 005/20 train 29.0571 val_l1 6.700 chr 17.437 neu 5.336 cr 0.423
+ep 006/20 train 29.0628 val_l1 6.720 chr 17.483 neu 5.362 cr 0.429
+ep 007/20 train 29.0887 val_l1 6.628 chr 17.701 neu 4.589 cr 0.391 *best
+ep 008/20 train 28.9326 val_l1 6.623 chr 17.899 neu 4.217 cr 0.362 *best
+ep 009/20 train 28.9412 val_l1 6.605 chr 17.720 neu 4.505 cr 0.383
+ep 010/20 train 29.1882 val_l1 6.610 chr 17.688 neu 4.522 cr 0.385
+ep 011/20 train 29.0279 val_l1 6.629 chr 17.449 neu 4.964 cr 0.420
+ep 012/20 train 28.5702 val_l1 6.634 chr 17.431 neu 5.013 cr 0.416
+ep 013/20 train 28.9593 val_l1 6.622 chr 17.652 neu 4.587 cr 0.394
+ep 014/20 train 28.9649 val_l1 6.563 chr 17.666 neu 4.346 cr 0.384 *best
+ep 015/20 train 28.9479 val_l1 6.644 chr 17.448 neu 4.943 cr 0.414
+ep 016/20 train 28.9005 val_l1 6.619 chr 17.372 neu 5.066 cr 0.425
+ep 017/20 train 28.8714 val_l1 6.611 chr 17.418 neu 4.896 cr 0.414
+ep 018/20 train 28.5805 val_l1 6.637 chr 17.388 neu 4.990 cr 0.421
+ep 019/20 train 28.7916 val_l1 6.613 chr 17.423 neu 4.840 cr 0.413
+ep 020/20 train 28.5413 val_l1 6.597 chr 17.361 neu 4.992 cr 0.422
+done best_crit 22.01217790085816

@@ -1,0 +1,44 @@
+train (855, 6, 512, 512) val (101, 6, 512, 512) load 38.2s
+baseline val: H L1 8.9787 raw L1 9.6486 | H chr 19.426 neu 12.495 cr 0.804 crit 31.920
+params 935362
+ep 001/40 train 17.6398 val_l1 6.863 chr 19.095 neu 3.646 cr 0.274 *best
+ep 002/40 train 16.7207 val_l1 6.774 chr 18.548 neu 4.261 cr 0.323
+ep 003/40 train 16.7131 val_l1 7.026 chr 19.466 neu 3.806 cr 0.274
+ep 004/40 train 16.7318 val_l1 6.749 chr 18.853 neu 3.611 cr 0.279 *best
+ep 005/40 train 16.5586 val_l1 6.843 chr 18.148 neu 4.994 cr 0.362
+ep 006/40 train 16.2804 val_l1 6.808 chr 18.523 neu 4.242 cr 0.313
+ep 007/40 train 16.4998 val_l1 6.849 chr 18.716 neu 4.187 cr 0.306
+ep 008/40 train 16.0558 val_l1 6.702 chr 18.858 neu 3.413 cr 0.268 *best
+ep 009/40 train 16.2856 val_l1 6.787 chr 18.630 neu 4.121 cr 0.299
+ep 010/40 train 16.1749 val_l1 6.813 chr 18.768 neu 4.030 cr 0.298
+ep 011/40 train 16.1907 val_l1 6.817 chr 18.410 neu 4.434 cr 0.332
+ep 012/40 train 16.0963 val_l1 6.754 chr 18.788 neu 3.588 cr 0.279
+ep 013/40 train 16.1155 val_l1 6.727 chr 18.474 neu 4.159 cr 0.312
+ep 014/40 train 16.1101 val_l1 6.717 chr 18.526 neu 3.876 cr 0.301
+ep 015/40 train 15.9943 val_l1 6.769 chr 18.893 neu 3.494 cr 0.273
+ep 016/40 train 16.2196 val_l1 6.742 chr 18.563 neu 4.040 cr 0.315
+ep 017/40 train 16.0541 val_l1 6.760 chr 19.115 neu 3.181 cr 0.252
+ep 018/40 train 15.8246 val_l1 6.704 chr 18.502 neu 3.769 cr 0.296 *best
+ep 019/40 train 15.8869 val_l1 6.682 chr 18.386 neu 3.917 cr 0.311
+ep 020/40 train 15.6055 val_l1 6.720 chr 18.734 neu 3.502 cr 0.275 *best
+ep 021/40 train 15.7759 val_l1 6.758 chr 18.572 neu 3.955 cr 0.305
+ep 022/40 train 15.5862 val_l1 6.707 chr 18.337 neu 4.051 cr 0.314
+ep 023/40 train 15.5166 val_l1 6.659 chr 18.586 neu 3.459 cr 0.285 *best
+ep 024/40 train 15.7720 val_l1 6.740 chr 18.848 neu 3.292 cr 0.264
+ep 025/40 train 15.7370 val_l1 6.676 chr 18.684 neu 3.362 cr 0.274
+ep 026/40 train 15.5775 val_l1 6.672 chr 18.541 neu 3.590 cr 0.295
+ep 027/40 train 15.4681 val_l1 6.721 chr 18.687 neu 3.502 cr 0.277
+ep 028/40 train 15.4477 val_l1 6.665 chr 18.784 neu 3.159 cr 0.264 *best
+ep 029/40 train 15.5410 val_l1 6.698 chr 18.660 neu 3.408 cr 0.282
+ep 030/40 train 15.2856 val_l1 6.705 chr 18.650 neu 3.507 cr 0.280
+ep 031/40 train 15.3184 val_l1 6.712 chr 18.804 neu 3.292 cr 0.265
+ep 032/40 train 15.5650 val_l1 6.653 chr 18.652 neu 3.328 cr 0.276
+ep 033/40 train 15.5381 val_l1 6.662 chr 18.510 neu 3.537 cr 0.288
+ep 034/40 train 15.1737 val_l1 6.671 chr 18.594 neu 3.414 cr 0.281
+ep 035/40 train 15.2773 val_l1 6.649 chr 18.496 neu 3.497 cr 0.287
+ep 036/40 train 15.0629 val_l1 6.683 chr 18.743 neu 3.222 cr 0.270
+ep 037/40 train 15.4250 val_l1 6.670 chr 18.577 neu 3.441 cr 0.283
+ep 038/40 train 15.0872 val_l1 6.667 chr 18.559 neu 3.431 cr 0.283
+ep 039/40 train 15.2150 val_l1 6.660 chr 18.471 neu 3.590 cr 0.293
+ep 040/40 train 15.2816 val_l1 6.661 chr 18.535 neu 3.459 cr 0.284
+done best_crit 21.943264527476398

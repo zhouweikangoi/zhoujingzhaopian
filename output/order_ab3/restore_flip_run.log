@@ -1,0 +1,220 @@
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[完成] p01_woman_1920s__blur12.jpg -> p01_woman_1920s__blur12_restored.jpg
+[完成] p01_woman_1920s__blur22.jpg -> p01_woman_1920s__blur22_restored.jpg
+[完成] p01_woman_1920s__fade.jpg -> p01_woman_1920s__fade_restored.jpg
+[完成] p01_woman_1920s__jpeg22.jpg -> p01_woman_1920s__jpeg22_restored.jpg
+[完成] p01_woman_1920s__lowres50.jpg -> p01_woman_1920s__lowres50_restored.jpg
+[完成] p01_woman_1920s__noise12.jpg -> p01_woman_1920s__noise12_restored.jpg
+[完成] p01_woman_1920s__orig.jpg -> p01_woman_1920s__orig_restored.jpg
+[完成] p02_1925__blur12.jpg -> p02_1925__blur12_restored.jpg
+[完成] p02_1925__blur22.jpg -> p02_1925__blur22_restored.jpg
+[完成] p02_1925__fade.jpg -> p02_1925__fade_restored.jpg
+[完成] p02_1925__jpeg22.jpg -> p02_1925__jpeg22_restored.jpg
+[完成] p02_1925__lowres50.jpg -> p02_1925__lowres50_restored.jpg
+[完成] p02_1925__noise12.jpg -> p02_1925__noise12_restored.jpg
+[完成] p02_1925__orig.jpg -> p02_1925__orig_restored.jpg
+[完成] p03_1920_01__blur12.jpg -> p03_1920_01__blur12_restored.jpg
+[完成] p03_1920_01__blur22.jpg -> p03_1920_01__blur22_restored.jpg
+[完成] p03_1920_01__fade.jpg -> p03_1920_01__fade_restored.jpg
+[完成] p03_1920_01__jpeg22.jpg -> p03_1920_01__jpeg22_restored.jpg
+[完成] p03_1920_01__lowres50.jpg -> p03_1920_01__lowres50_restored.jpg
+[完成] p03_1920_01__noise12.jpg -> p03_1920_01__noise12_restored.jpg
+[完成] p03_1920_01__orig.jpg -> p03_1920_01__orig_restored.jpg
+[完成] p04_1920_02__blur12.jpg -> p04_1920_02__blur12_restored.jpg
+[完成] p04_1920_02__blur22.jpg -> p04_1920_02__blur22_restored.jpg
+[完成] p04_1920_02__fade.jpg -> p04_1920_02__fade_restored.jpg
+[完成] p04_1920_02__jpeg22.jpg -> p04_1920_02__jpeg22_restored.jpg
+[完成] p04_1920_02__lowres50.jpg -> p04_1920_02__lowres50_restored.jpg
+[完成] p04_1920_02__noise12.jpg -> p04_1920_02__noise12_restored.jpg
+[完成] p04_1920_02__orig.jpg -> p04_1920_02__orig_restored.jpg
+[完成] p05_1936__blur12.jpg -> p05_1936__blur12_restored.jpg
+[完成] p05_1936__blur22.jpg -> p05_1936__blur22_restored.jpg
+[完成] p05_1936__fade.jpg -> p05_1936__fade_restored.jpg
+[完成] p05_1936__jpeg22.jpg -> p05_1936__jpeg22_restored.jpg
+[完成] p05_1936__lowres50.jpg -> p05_1936__lowres50_restored.jpg
+[完成] p05_1936__noise12.jpg -> p05_1936__noise12_restored.jpg
+[完成] p05_1936__orig.jpg -> p05_1936__orig_restored.jpg
+[完成] p06_cropped_pair__blur12.jpg -> p06_cropped_pair__blur12_restored.jpg
+[完成] p06_cropped_pair__blur22.jpg -> p06_cropped_pair__blur22_restored.jpg
+[完成] p06_cropped_pair__fade.jpg -> p06_cropped_pair__fade_restored.jpg
+[完成] p06_cropped_pair__jpeg22.jpg -> p06_cropped_pair__jpeg22_restored.jpg
+[完成] p06_cropped_pair__lowres50.jpg -> p06_cropped_pair__lowres50_restored.jpg
+[完成] p06_cropped_pair__noise12.jpg -> p06_cropped_pair__noise12_restored.jpg
+[完成] p06_cropped_pair__orig.jpg -> p06_cropped_pair__orig_restored.jpg
+[完成] p07_chongqing_group__blur12.jpg -> p07_chongqing_group__blur12_restored.jpg
+[完成] p07_chongqing_group__blur22.jpg -> p07_chongqing_group__blur22_restored.jpg
+[完成] p07_chongqing_group__fade.jpg -> p07_chongqing_group__fade_restored.jpg
+[完成] p07_chongqing_group__jpeg22.jpg -> p07_chongqing_group__jpeg22_restored.jpg
+[完成] p07_chongqing_group__lowres50.jpg -> p07_chongqing_group__lowres50_restored.jpg
+[完成] p07_chongqing_group__noise12.jpg -> p07_chongqing_group__noise12_restored.jpg
+[完成] p07_chongqing_group__orig.jpg -> p07_chongqing_group__orig_restored.jpg
+[完成] p08_li_min__blur12.jpg -> p08_li_min__blur12_restored.jpg
+[完成] p08_li_min__blur22.jpg -> p08_li_min__blur22_restored.jpg
+[完成] p08_li_min__fade.jpg -> p08_li_min__fade_restored.jpg
+[完成] p08_li_min__jpeg22.jpg -> p08_li_min__jpeg22_restored.jpg
+[完成] p08_li_min__lowres50.jpg -> p08_li_min__lowres50_restored.jpg
+[完成] p08_li_min__noise12.jpg -> p08_li_min__noise12_restored.jpg
+[完成] p08_li_min__orig.jpg -> p08_li_min__orig_restored.jpg
+[完成] p09_he_zizhen__blur12.jpg -> p09_he_zizhen__blur12_restored.jpg
+[完成] p09_he_zizhen__blur22.jpg -> p09_he_zizhen__blur22_restored.jpg
+[完成] p09_he_zizhen__fade.jpg -> p09_he_zizhen__fade_restored.jpg
+[完成] p09_he_zizhen__jpeg22.jpg -> p09_he_zizhen__jpeg22_restored.jpg
+[完成] p09_he_zizhen__lowres50.jpg -> p09_he_zizhen__lowres50_restored.jpg
+[完成] p09_he_zizhen__noise12.jpg -> p09_he_zizhen__noise12_restored.jpg
+[完成] p09_he_zizhen__orig.jpg -> p09_he_zizhen__orig_restored.jpg
+[完成] p10_leaving_yanan__blur12.jpg -> p10_leaving_yanan__blur12_restored.jpg
+[完成] p10_leaving_yanan__blur22.jpg -> p10_leaving_yanan__blur22_restored.jpg
+[完成] p10_leaving_yanan__fade.jpg -> p10_leaving_yanan__fade_restored.jpg
+[完成] p10_leaving_yanan__jpeg22.jpg -> p10_leaving_yanan__jpeg22_restored.jpg
+[完成] p10_leaving_yanan__lowres50.jpg -> p10_leaving_yanan__lowres50_restored.jpg
+[完成] p10_leaving_yanan__noise12.jpg -> p10_leaving_yanan__noise12_restored.jpg
+[完成] p10_leaving_yanan__orig.jpg -> p10_leaving_yanan__orig_restored.jpg
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+E:\python\project\zhoujingzhaopian\.venv\lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+[钉住] --gate 开启，input_size 768 -> 512（768+ 属 OOD，见 E049；768 仅作门控多尺度的一路）
+[上色] 设备: cuda | 权重=modelscope | input_size=512 | 门控=开 | 暗部补色x1.4 | 高光中性化 | 人脸解析约束
+[解析] p01_woman_1920s__blur12_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p01_woman_1920s__blur12_restored.jpg -> p01_woman_1920s__blur12_restored_color.jpg
+[解析] p01_woman_1920s__blur22_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p01_woman_1920s__blur22_restored.jpg -> p01_woman_1920s__blur22_restored_color.jpg
+[解析] p01_woman_1920s__fade_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p01_woman_1920s__fade_restored.jpg -> p01_woman_1920s__fade_restored_color.jpg
+[解析] p01_woman_1920s__jpeg22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p01_woman_1920s__jpeg22_restored.jpg -> p01_woman_1920s__jpeg22_restored_color.jpg
+[解析] p01_woman_1920s__lowres50_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p01_woman_1920s__lowres50_restored.jpg -> p01_woman_1920s__lowres50_restored_color.jpg
+[解析] p01_woman_1920s__noise12_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p01_woman_1920s__noise12_restored.jpg -> p01_woman_1920s__noise12_restored_color.jpg
+[解析] p01_woman_1920s__orig_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p01_woman_1920s__orig_restored.jpg -> p01_woman_1920s__orig_restored_color.jpg
+[解析] p02_1925__blur12_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p02_1925__blur12_restored.jpg -> p02_1925__blur12_restored_color.jpg
+[解析] p02_1925__blur22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p02_1925__blur22_restored.jpg -> p02_1925__blur22_restored_color.jpg
+[解析] p02_1925__fade_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p02_1925__fade_restored.jpg -> p02_1925__fade_restored_color.jpg
+[解析] p02_1925__jpeg22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p02_1925__jpeg22_restored.jpg -> p02_1925__jpeg22_restored_color.jpg
+[解析] p02_1925__lowres50_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p02_1925__lowres50_restored.jpg -> p02_1925__lowres50_restored_color.jpg
+[解析] p02_1925__noise12_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p02_1925__noise12_restored.jpg -> p02_1925__noise12_restored_color.jpg
+[解析] p02_1925__orig_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p02_1925__orig_restored.jpg -> p02_1925__orig_restored_color.jpg
+[解析] p03_1920_01__blur12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p03_1920_01__blur12_restored.jpg -> p03_1920_01__blur12_restored_color.jpg
+[解析] p03_1920_01__blur22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p03_1920_01__blur22_restored.jpg -> p03_1920_01__blur22_restored_color.jpg
+[解析] p03_1920_01__fade_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p03_1920_01__fade_restored.jpg -> p03_1920_01__fade_restored_color.jpg
+[解析] p03_1920_01__jpeg22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p03_1920_01__jpeg22_restored.jpg -> p03_1920_01__jpeg22_restored_color.jpg
+[解析] p03_1920_01__lowres50_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p03_1920_01__lowres50_restored.jpg -> p03_1920_01__lowres50_restored_color.jpg
+[解析] p03_1920_01__noise12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p03_1920_01__noise12_restored.jpg -> p03_1920_01__noise12_restored_color.jpg
+[解析] p03_1920_01__orig_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p03_1920_01__orig_restored.jpg -> p03_1920_01__orig_restored_color.jpg
+[解析] p04_1920_02__blur12_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p04_1920_02__blur12_restored.jpg -> p04_1920_02__blur12_restored_color.jpg
+[解析] p04_1920_02__blur22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p04_1920_02__blur22_restored.jpg -> p04_1920_02__blur22_restored_color.jpg
+[解析] p04_1920_02__fade_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p04_1920_02__fade_restored.jpg -> p04_1920_02__fade_restored_color.jpg
+[解析] p04_1920_02__jpeg22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p04_1920_02__jpeg22_restored.jpg -> p04_1920_02__jpeg22_restored_color.jpg
+[解析] p04_1920_02__lowres50_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p04_1920_02__lowres50_restored.jpg -> p04_1920_02__lowres50_restored_color.jpg
+[解析] p04_1920_02__noise12_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p04_1920_02__noise12_restored.jpg -> p04_1920_02__noise12_restored_color.jpg
+[解析] p04_1920_02__orig_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p04_1920_02__orig_restored.jpg -> p04_1920_02__orig_restored_color.jpg
+[解析] p05_1936__blur12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p05_1936__blur12_restored.jpg -> p05_1936__blur12_restored_color.jpg
+[解析] p05_1936__blur22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p05_1936__blur22_restored.jpg -> p05_1936__blur22_restored_color.jpg
+[解析] p05_1936__fade_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p05_1936__fade_restored.jpg -> p05_1936__fade_restored_color.jpg
+[解析] p05_1936__jpeg22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p05_1936__jpeg22_restored.jpg -> p05_1936__jpeg22_restored_color.jpg
+[解析] p05_1936__lowres50_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p05_1936__lowres50_restored.jpg -> p05_1936__lowres50_restored_color.jpg
+[解析] p05_1936__noise12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p05_1936__noise12_restored.jpg -> p05_1936__noise12_restored_color.jpg
+[解析] p05_1936__orig_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p05_1936__orig_restored.jpg -> p05_1936__orig_restored_color.jpg
+[解析] p06_cropped_pair__blur12_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p06_cropped_pair__blur12_restored.jpg -> p06_cropped_pair__blur12_restored_color.jpg
+[解析] p06_cropped_pair__blur22_restored.jpg: 4 张脸，组 ['skin', 'lip']
+[完成] p06_cropped_pair__blur22_restored.jpg -> p06_cropped_pair__blur22_restored_color.jpg
+[解析] p06_cropped_pair__fade_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p06_cropped_pair__fade_restored.jpg -> p06_cropped_pair__fade_restored_color.jpg
+[解析] p06_cropped_pair__jpeg22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p06_cropped_pair__jpeg22_restored.jpg -> p06_cropped_pair__jpeg22_restored_color.jpg
+[解析] p06_cropped_pair__lowres50_restored.jpg: 4 张脸，组 ['skin', 'lip']
+[完成] p06_cropped_pair__lowres50_restored.jpg -> p06_cropped_pair__lowres50_restored_color.jpg
+[解析] p06_cropped_pair__noise12_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p06_cropped_pair__noise12_restored.jpg -> p06_cropped_pair__noise12_restored_color.jpg
+[解析] p06_cropped_pair__orig_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p06_cropped_pair__orig_restored.jpg -> p06_cropped_pair__orig_restored_color.jpg
+[解析] p07_chongqing_group__blur12_restored.jpg: 8 张脸，组 ['skin', 'lip']
+[完成] p07_chongqing_group__blur12_restored.jpg -> p07_chongqing_group__blur12_restored_color.jpg
+[解析] p07_chongqing_group__blur22_restored.jpg: 8 张脸，组 ['skin', 'lip']
+[完成] p07_chongqing_group__blur22_restored.jpg -> p07_chongqing_group__blur22_restored_color.jpg
+[解析] p07_chongqing_group__fade_restored.jpg: 7 张脸，组 ['skin', 'lip']
+[完成] p07_chongqing_group__fade_restored.jpg -> p07_chongqing_group__fade_restored_color.jpg
+[解析] p07_chongqing_group__jpeg22_restored.jpg: 6 张脸，组 ['skin', 'lip']
+[完成] p07_chongqing_group__jpeg22_restored.jpg -> p07_chongqing_group__jpeg22_restored_color.jpg
+[解析] p07_chongqing_group__lowres50_restored.jpg: 8 张脸，组 ['skin', 'lip']
+[完成] p07_chongqing_group__lowres50_restored.jpg -> p07_chongqing_group__lowres50_restored_color.jpg
+[解析] p07_chongqing_group__noise12_restored.jpg: 6 张脸，组 ['skin', 'lip']
+[完成] p07_chongqing_group__noise12_restored.jpg -> p07_chongqing_group__noise12_restored_color.jpg
+[解析] p07_chongqing_group__orig_restored.jpg: 7 张脸，组 ['skin', 'lip']
+[完成] p07_chongqing_group__orig_restored.jpg -> p07_chongqing_group__orig_restored_color.jpg
+[解析] p08_li_min__blur12_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p08_li_min__blur12_restored.jpg -> p08_li_min__blur12_restored_color.jpg
+[解析] p08_li_min__blur22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p08_li_min__blur22_restored.jpg -> p08_li_min__blur22_restored_color.jpg
+[解析] p08_li_min__fade_restored.jpg: 3 张脸，组 ['skin', 'lip']
+[完成] p08_li_min__fade_restored.jpg -> p08_li_min__fade_restored_color.jpg
+[解析] p08_li_min__jpeg22_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p08_li_min__jpeg22_restored.jpg -> p08_li_min__jpeg22_restored_color.jpg
+[解析] p08_li_min__lowres50_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p08_li_min__lowres50_restored.jpg -> p08_li_min__lowres50_restored_color.jpg
+[解析] p08_li_min__noise12_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p08_li_min__noise12_restored.jpg -> p08_li_min__noise12_restored_color.jpg
+[解析] p08_li_min__orig_restored.jpg: 2 张脸，组 ['skin', 'lip']
+[完成] p08_li_min__orig_restored.jpg -> p08_li_min__orig_restored_color.jpg
+[解析] p09_he_zizhen__blur12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p09_he_zizhen__blur12_restored.jpg -> p09_he_zizhen__blur12_restored_color.jpg
+[解析] p09_he_zizhen__blur22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p09_he_zizhen__blur22_restored.jpg -> p09_he_zizhen__blur22_restored_color.jpg
+[解析] p09_he_zizhen__fade_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p09_he_zizhen__fade_restored.jpg -> p09_he_zizhen__fade_restored_color.jpg
+[解析] p09_he_zizhen__jpeg22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p09_he_zizhen__jpeg22_restored.jpg -> p09_he_zizhen__jpeg22_restored_color.jpg
+[解析] p09_he_zizhen__lowres50_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p09_he_zizhen__lowres50_restored.jpg -> p09_he_zizhen__lowres50_restored_color.jpg
+[解析] p09_he_zizhen__noise12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p09_he_zizhen__noise12_restored.jpg -> p09_he_zizhen__noise12_restored_color.jpg
+[解析] p09_he_zizhen__orig_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p09_he_zizhen__orig_restored.jpg -> p09_he_zizhen__orig_restored_color.jpg
+[解析] p10_leaving_yanan__blur12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p10_leaving_yanan__blur12_restored.jpg -> p10_leaving_yanan__blur12_restored_color.jpg
+[解析] p10_leaving_yanan__blur22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p10_leaving_yanan__blur22_restored.jpg -> p10_leaving_yanan__blur22_restored_color.jpg
+[解析] p10_leaving_yanan__fade_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p10_leaving_yanan__fade_restored.jpg -> p10_leaving_yanan__fade_restored_color.jpg
+[解析] p10_leaving_yanan__jpeg22_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p10_leaving_yanan__jpeg22_restored.jpg -> p10_leaving_yanan__jpeg22_restored_color.jpg
+[解析] p10_leaving_yanan__lowres50_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p10_leaving_yanan__lowres50_restored.jpg -> p10_leaving_yanan__lowres50_restored_color.jpg
+[解析] p10_leaving_yanan__noise12_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p10_leaving_yanan__noise12_restored.jpg -> p10_leaving_yanan__noise12_restored_color.jpg
+[解析] p10_leaving_yanan__orig_restored.jpg: 1 张脸，组 ['skin', 'lip']
+[完成] p10_leaving_yanan__orig_restored.jpg -> p10_leaving_yanan__orig_restored_color.jpg

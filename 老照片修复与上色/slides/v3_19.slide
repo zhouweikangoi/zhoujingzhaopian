@@ -7,19 +7,20 @@
     <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10 }}>能复现、能回退、能量化——这是这套管线最想留给后面的东西。</Text>
 
     <Box style={{ flexDirection: 'row', gap: 25, marginTop: 14 }}>
-      <Box style={{ width: 370, height: 412, background: '#F7F9FC', borderTop: '4px solid #0E3F8C', borderRadius: 6, flexDirection: 'column', padding: 20 }}>
+      <Box style={{ width: 370, height: 424, background: '#F7F9FC', borderTop: '4px solid #0E3F8C', borderRadius: 6, flexDirection: 'column', padding: 20 }}>
         <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>结论</Text>
-        <Box style={{ flexDirection: 'column', gap: 10, marginTop: 14 }}>
+        <Box style={{ flexDirection: 'column', gap: 8, marginTop: 12 }}>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 高光假色 −16~40%，暗部实色 +10~44%，六组指标全部同向。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 优化全关即等价上游（maxdiff = 0），可随时回退做对照。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 6 张 best 档一次跑通；修复无系统增益，已默认关闭（E052）。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 每项优化都有 E 编号依据，改完必有回归验证。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 学习式精修（E053）：中性假色 −78% 可学，彩色保真代价过大，不替换管线。</Text>
         </Box>
       </Box>
 
-      <Box style={{ width: 370, height: 412, background: '#F7F9FC', borderTop: '4px solid #8B97A8', borderRadius: 6, flexDirection: 'column', padding: 20 }}>
+      <Box style={{ width: 370, height: 424, background: '#F7F9FC', borderTop: '4px solid #8B97A8', borderRadius: 6, flexDirection: 'column', padding: 20 }}>
         <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>已知局限</Text>
-        <Box style={{ flexDirection: 'column', gap: 10, marginTop: 14 }}>
+        <Box style={{ flexDirection: 'column', gap: 8, marginTop: 12 }}>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 多人合影肤色偏保守，补偿上限还没扫满。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 人脸解析贡献 ≤ 0.17，接近噪声，属于备用件。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 高调 sepia 老照片仍偏淡，方向未定论。</Text>
@@ -27,18 +28,19 @@
         </Box>
       </Box>
 
-      <Box style={{ width: 370, height: 412, background: '#F0F5FC', borderTop: '4px solid #3D7BD9', borderRadius: 6, flexDirection: 'column', padding: 20 }}>
+      <Box style={{ width: 370, height: 424, background: '#F0F5FC', borderTop: '4px solid #3D7BD9', borderRadius: 6, flexDirection: 'column', padding: 20 }}>
         <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>下一步</Text>
-        <Box style={{ flexDirection: 'column', gap: 10, marginTop: 14 }}>
+        <Box style={{ flexDirection: 'column', gap: 8, marginTop: 12 }}>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 扫肤色补偿上限，覆盖多人合影场景。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 换更细粒度人脸分割，或直接去掉该开关。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 高光阈值按面积自适应，专治高调图。</Text>
           <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 门控 4 路推理缓存与并行，把 17% 耗时压回去。</Text>
+          <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>· 更大模型与跨域真值（早期彩照）重试 learned refiner。</Text>
         </Box>
       </Box>
     </Box>
 
-    <Box style={{ marginTop: 12, height: 48, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+    <Box style={{ marginTop: 10, height: 46, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
       <Text style={{ fontSize: 18, color: '#FFFFFF' }}>一句话总结：把「高光去假色、暗部补实色、门控兜肤色」做成可开关、可回归、可复测的管线。</Text>
     </Box>
   </Box>

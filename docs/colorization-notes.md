@@ -10,13 +10,17 @@
 ## 一、快速上手
 
 ```bash
-# 全流程（修复 → 上色），默认即最优档
+# 默认：只上色（color 阶段），默认即最优档
+python pipeline/restore_photo.py <照片...>
+#   → <名>_color.jpg      上色后，默认最终产物
+
+# 可选：先 GFPGAN 人脸修复再上色（仅在需要人脸近景/放大/成片特写时加）
 python pipeline/restore_photo.py <照片...> --stage all
 #   → <名>_restored.jpg   人脸修复后
-#   → <名>_color.jpg      上色后，全链路最终产物
+#   → <名>_restored_color.jpg  上色后
 
 # 回退到出厂裸跑（与本版关掉全部优化时逐像素一致）
-python pipeline/restore_photo.py <照片> --stage all --preset none
+python pipeline/restore_photo.py <照片> --preset none
 
 # 在最优档之上单独关掉某个开关
 python pipeline/restore_photo.py <照片> --preset best --no-gate
@@ -25,6 +29,13 @@ python pipeline/restore_photo.py <照片> --preset best --dark-boost 0
 # 完整参数
 python pipeline/restore_photo.py --help
 ```
+
+> **阶段默认值（2026-12-18 起）**：`--stage` 默认 `color`（只上色），`faces` 降级为按需可选。
+> 依据 E052（10 图 × 7 退化 = 70 条件）：GFPGAN 只改人脸（0.21–5.71% 像素），
+> 对 12 项上色指标无系统性增益（Holm 校正后无一显著），但耗时 **+38%**；
+> 课程 6 张素材中 5 张街景无脸，修复不改像素却仍耗时。
+> 修复的可见作用是人脸结构与清晰度（皮肤纹理中位 133.9 → 364.0），
+> 需要人脸近景时才加 `--stage all`。
 
 ---
 
@@ -220,7 +231,8 @@ GFPGAN 会把人脸抹成"蜡像感"。按比例 A 把修复结果与原图混�
 |---|---|
 | `--preset none`（全关）== 上游原版输出 | **maxdiff = 0** |
 | 裸跑（默认档）== 修三态前的默认档 | **maxdiff = 0** |
-| `--stage all` 全流程 | 通过 |
+| 默认 `--stage color`（只上色） | 通过，产物 `<名>_color.jpg`，不生成 `_restored.jpg` |
+| `--stage all` 全流程 | 通过，产物 `<名>_restored.jpg` → `<名>_restored_color.jpg` |
 
 ---
 
@@ -234,6 +246,9 @@ GFPGAN 会把人脸抹成"蜡像感"。按比例 A 把修复结果与原图混�
 4. **`auto_input_size` 取批次最大边长**的设计仍有隐患：门控路径已钉住 512，
    但 `--preset none` 处理大图批次时仍会走 768（OOD，可能产生噪点）。
 5. **门控不能与 `--ab-gain` 同用**（门控已在 ab 空间做重加权）。
+6. **修复（faces 阶段）默认关闭**：E052 70 条件未检出对上色指标的系统性增益，
+   耗时 +38%；唯一可测作用是改变人脸纹理/清晰度（双向：大脸抹平、小脸锐化）。
+   仍有蜡像感风险，仅按需用 `--stage all`。
 
 ---
 

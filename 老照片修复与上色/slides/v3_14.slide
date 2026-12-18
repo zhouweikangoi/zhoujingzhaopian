@@ -1,0 +1,28 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>03 实验与结果</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>三态对比：原图 → 修复 → 上色</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Box style={{ flexDirection: 'row', gap: 32, marginTop: 16 }}>
+      <Box style={{ width: 600, flexDirection: 'column' }}>
+        <Image src="assets/compare_woman.jpg" style={{ width: 600, height: 326, objectFit: 'contain', border: '1px solid #E5E7EB', borderRadius: 6 }} />
+        <Text style={{ fontSize: 14, color: '#4A5568', marginTop: 8 }}>woman_pongee_1920s · 1920s 绸衫女子 · 从左到右：原图 / GFPGAN 修复 / DDColor 上色</Text>
+      </Box>
+      <Box style={{ width: 528, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C' }}>观察结论</Text>
+        <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5, marginTop: 10 }}>三栏从左到右依次为原图、GFPGAN 修复图与 DDColor 上色图（同一张照片、同一参数 --preset best --stage all）。修复让这张人像的五官轮廓更清楚、颗粒更少；但 E052 的 70 条件 A/B 对照表明，修复只改动人脸 0.21–5.71% 像素，对上色指标无系统性增益、耗时 +38%，所以默认只上色、修复按需开启。上色阶段把灰度映射为 Lab 色度：高光不再过曝发黄，暗部衣物由“纯黑”变为可辨的深色层次，肤色稳定无红脸黄脸；六项优化只动色度，亮度与结构原样保留。</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 14, height: 52, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF' }}>量化看：高光假色 −16~40%，暗部实色 +10~44%（详见后两页）。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>14</Text>
+  </Box>
+</Slide>

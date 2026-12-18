@@ -14,10 +14,14 @@
 
 - ✅ **L1 视差管线已跑通**：照片 → Depth-Anything-V2 深度估计 → GPU 视差着色 → 相机运动视频
   - 成品示例：`output/test_old_photo_fly-in.mp4`（1280×720，8s，v2 飞入+运动模糊）
-- ✅ **L1.5 修复/上色管线已跑通**（GFPGAN v1.4 人脸修复 + DDColor 上色，CUDA）：
-  `python pipeline/restore_photo.py <照片> --stage all` → `<名>_restored.jpg` → `<名>_color.jpg`
+- ✅ **L1.5 上色管线已跑通**（DDColor 上色 + 六项优化，CUDA）：
+  `python pipeline/restore_photo.py <照片...>`（**默认只上色**）→ `<名>_color.jpg`
+  - 人脸修复（GFPGAN）是**按需可选阶段**：`--stage all` 先修复人脸再上色 → `<名>_restored.jpg` → `<名>_restored_color.jpg`
+  - 默认关闭修复的依据（E052，10 图 × 7 退化 = 70 条件）：修复只改人脸（0.21–5.71% 像素），
+    对上色指标无系统性增益（12 项无一显著改善），耗时 +38%；无脸街景更是零收益纯耗时
+  - 需要人脸近景/放大/成片特写时，再临时加 `--stage all`（修复混合 0.85 保留 15% 颗粒）
   - **默认即最优档 `--preset best`**（E048~E050 实测）：modelscope 权重 + 置信度门控 + 暗部补色 1.4
-    + 高光中性化（按高光面积自适应）+ 人脸语义约束 + 皮肤彩度补偿 1.8 + 修复混合 0.85
+    + 高光中性化（按高光面积自适应）+ 人脸语义约束 + 皮肤彩度补偿 1.8
   - 需要与历史结果严格对齐或做对照实验时用 `--preset none` 回到出厂裸跑（逐像素一致，零回归）
   - 每个开关都能在预设档之上单独关闭：`--no-gate` / `--no-neutral-high` / `--no-face-parse`
     / `--dark-boost 0`（三态语义：`None`=用预设值，显式值=用户优先）

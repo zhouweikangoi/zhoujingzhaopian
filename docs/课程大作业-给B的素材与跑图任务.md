@@ -35,6 +35,8 @@ venv/Scripts/python.exe pipeline/restore_photo.py <照片> --stage all --preset 
 
 跑不通就退 `--preset none`。每张留：原图 / 修复图 / 上色图 / 失败案例。记下参数、耗时、出问题的地方。
 
+> 2026-12-18 更新：`--stage` 默认已改为 `color`（只上色），只有需要人脸修复时才加 `--stage all`；本任务执行时默认仍是 `all`，历史产物不变。
+
 ## P2 — 供稿（给郑做文档用）
 
 每人交 100～200 字原始材料，你负责这几块：

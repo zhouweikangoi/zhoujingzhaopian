@@ -1,0 +1,70 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>03 实验与结果</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>版本对比：上游原版 vs 本版最优档</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+    <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>三张真黑白老照片（1018px 级，同输入字节一致），同机同参数各跑一遍；浅灰为上游原版，深蓝为本版。</Text>
+
+    <Box style={{ flexDirection: 'row', gap: 24, marginTop: 10 }}>
+      <Box style={{ width: 690, height: 390, background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 8, padding: 10 }}>
+        <Chart
+          style={{ width: 668, height: 368 }}
+          chartType='barChart'
+          barDirection='column'
+          grouping='clustered'
+          title='高光区（假色，越低越好）与暗部（实色，越高越好）C*'
+          titleColor='#0E3F8C'
+          showLegend={true}
+          showDataLabels={false}
+          legendColor='#4A5568'
+          axisColor='#8B97A8'
+          colors={['#B8C4D6', '#1E4FA8']}
+          background='#FFFFFF'
+          data={[
+            ['照片 · 区域', '上游原版', '本版最优档'],
+            ['s1 1920 高光', 21.20, 12.77],
+            ['s2 1936 高光', 13.85, 9.91],
+            ['s3 合影 高光', 17.52, 14.73],
+            ['s1 1920 暗部', 11.79, 16.94],
+            ['s2 1936 暗部', 7.53, 8.71],
+            ['s3 合影 暗部', 8.68, 9.53],
+          ]}
+        />
+      </Box>
+
+      <Box style={{ width: 446, flexDirection: 'column', gap: 17 }}>
+        <Box style={{ height: 119, background: '#F0F5FC', borderLeft: '4px solid #1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+          <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', width: 140 }}>−40%</Text>
+          <Box style={{ flexDirection: 'column', flex: 1 }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#0E3F8C' }}>高光假色（s1）</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>三张区间 −16% ~ −40%</Text>
+          </Box>
+        </Box>
+        <Box style={{ height: 119, background: '#F0F5FC', borderLeft: '4px solid #1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+          <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', width: 140 }}>+44%</Text>
+          <Box style={{ flexDirection: 'column', flex: 1 }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#0E3F8C' }}>暗部实色（s1）</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>三张区间 +10% ~ +44%</Text>
+          </Box>
+        </Box>
+        <Box style={{ height: 119, background: '#F0F5FC', borderLeft: '4px solid #1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 20px' }}>
+          <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', width: 140 }}>+17%</Text>
+          <Box style={{ flexDirection: 'column', flex: 1 }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#0E3F8C' }}>单次耗时</Text>
+            <Text style={{ fontSize: 13, color: '#4A5568', marginTop: 4 }}>3 张 23.0s → 26.8s</Text>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 12, height: 50, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 18, color: '#FFFFFF' }}>六组指标全部朝正确方向移动：高光 s1 −40% / s2 −28% / s3 −16%，暗部 s1 +44% / s2 +16% / s3 +10%。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>16</Text>
+  </Box>
+</Slide>

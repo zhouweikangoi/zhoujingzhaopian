@@ -3,14 +3,20 @@
 """
 《走进一张照片》 W2 管线 · 老照片修复 + 上色
 
+默认只跑 color（上色）阶段；faces（GFPGAN 人脸修复）是按需可选阶段（--stage all）：
+E052（10 图 × 7 退化 = 70 条件）实测：修复只改人脸（0.21–5.71% 像素），
+对 12 项上色指标无系统性增益（Holm 校正后无一显著），但耗时 +38%；
+仅当需要人脸近景/放大/成片特写时才开。无脸素材（如街景）修复不改像素却仍耗时。
+
 流程（--stage all 按此顺序，各阶段以子进程隔离——GFPGAN 用的 pip 版 basicsr
 与 DDColor 自带的 vendored basicsr 不能共存于同一进程）：
-    faces : GFPGAN v1.4 人脸修复/增强（黑白照可直接处理；无人脸自动跳过）
-    color : DDColor 上色（只对灰度图生效；彩色图原样通过）
+    faces : [可选] GFPGAN v1.4 人脸修复/增强（黑白照可直接处理；无人脸自动跳过）
+    color : [默认] DDColor 上色（只对灰度图生效；彩色图原样通过）
 
 用法：
-    python pipeline/restore_photo.py <照片...> --stage all          # input_size 自动（大图 768）
-    python pipeline/restore_photo.py <照片> --stage color --input-size 512
+    python pipeline/restore_photo.py <照片...>                      # 默认只上色（--stage color）
+    python pipeline/restore_photo.py <照片...> --stage all          # 可选：先修复人脸再上色（耗时 +38%）
+    python pipeline/restore_photo.py <照片> --input-size 512
     python pipeline/restore_photo.py <深褐调照片> --force           # 强制上色 sepia 老照片
     python pipeline/restore_photo.py <照片> --saturation 1.15       # 饱和度增强（推荐值）
     python pipeline/restore_photo.py <高反差sepia照片> --force --prep clahe
@@ -24,7 +30,8 @@
     python pipeline/restore_photo.py <黄脸人像> --face-parse          # 人脸解析约束：皮肤/唇色相旋向先验（见 E036）
     python pipeline/restore_photo.py <低清人像> --face-blend 0.85     # 修复与原图混合，缓解蜡像感（见 E038）
 
-输出：<原名>_restored.jpg（修复后）、<原名>_color.jpg（上色后，全链路最终产物）
+输出：<原名>_color.jpg（上色后，默认全链路最终产物）；
+      --stage all 时先输出 <原名>_restored.jpg（修复后），最终产物为 <原名>_restored_color.jpg
 注：读写图片走 np.fromfile/imdecode——cv2.imread/imwrite 在 Windows 上不支持
     中文等非 ASCII 路径（会静默返回 None / 不落盘），本项目工作区为中文路径，必须兼容。
 模型：models/gfpgan/GFPGANv1.4.pth
@@ -599,7 +606,10 @@ def self_run(stage: str, paths: list[Path], input_size: "int | None" = None,
 def main() -> None:
     ap = argparse.ArgumentParser(description="老照片修复+上色管线")
     ap.add_argument("images", nargs="+", help="输入照片（可多张）")
-    ap.add_argument("--stage", default="all", choices=["all", "faces", "color"])
+    ap.add_argument("--stage", default="color", choices=["all", "faces", "color"],
+                    help="执行阶段：color（默认，只上色）| all（先 faces 人脸修复再上色，"
+                         "适用于人脸近景/放大/成片特写；E052 70 条件实测对上色指标无系统增益，"
+                         "耗时 +38%%）| faces（只输出修复图）")
     ap.add_argument("--input-size", type=int, default=None,
                     help="DDColor 输入边长（默认自动：≥1000px 用 768，否则 512；见 E008）")
     ap.add_argument("--force", action="store_true",
@@ -625,6 +635,7 @@ def main() -> None:
                          "导致的整体偏色，见 E024。--no-neutral-high 可单独关闭")
     ap.add_argument("--face-blend", type=float, default=None, metavar="A",
                     help="修复结果与原图的混合比例 A（1.0=纯 GFPGAN，默认）。"
+                         "仅 --stage all / faces 生效。"
                          "0.8~0.9 可保留部分原始颗粒、缓解低清照片的蜡像感，见 E038")
     ap.add_argument("--face-parse", action=BooleanOptionalAction, default=None,
                     help="人脸解析语义约束：把皮肤色相旋向 52°、唇旋向 18°（只改色相，"

@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 60 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 2 }}>01 选题与素材</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.25, marginTop: 6 }}>研究背景：老照片上色的三类典型问题</Text>
+    <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginTop: 10 }} />
+
+    <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.65, marginTop: 16 }}>老照片承载着城市与家庭的记忆，但受拍摄条件与时间侵蚀，多数存在褪色、划痕、噪点与细节模糊；黑白照片丢失了颜色信息，后人难以感知当年的街景与生活质感。深度学习让自动上色成为可能：DDColor 依据语义为灰度图预测 Lab 色度；如需要人脸近景，可选 GFPGAN 先恢复人脸结构。但通用模型直接用于历史照片时，常出现三类问题——亮部被染上明显假色，暗部衣物上完色仍是黑的，人脸肤色偏黄或过红。本课程大作业围绕这三点，在开源管线基础上做了六项优化，并用 6 张公版历史照片验证了效果。</Text>
+
+    <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C', marginTop: 16 }}>三类典型问题</Text>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', marginTop: 10 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1E4FA8', width: 34, lineHeight: 1.5 }}>01</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5, flex: 1 }}><span style={{ fontWeight: 'bold', color: '#0E3F8C' }}>高光假色</span>　白墙、天空、过曝皮肤被染上明显黄绿色，整张照片显得发黄。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', marginTop: 6 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1E4FA8', width: 34, lineHeight: 1.5 }}>02</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5, flex: 1 }}><span style={{ fontWeight: 'bold', color: '#0E3F8C' }}>暗部失色</span>　深色衣物的彩度在低亮度下视觉不可见，上完色依然读作“黑”。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', marginTop: 6 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1E4FA8', width: 34, lineHeight: 1.5 }}>03</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5, flex: 1 }}><span style={{ fontWeight: 'bold', color: '#0E3F8C' }}>肤色失真</span>　人脸被通用模型处理后容易偏黄或过红，或出现蜡像般的塑料感。</Text>
+    </Box>
+
+    <Box style={{ marginTop: 16, height: 52, background: '#1E4FA8', borderRadius: 6, flexDirection: 'row', alignItems: 'center', padding: '0 24px' }}>
+      <Text style={{ fontSize: 21, color: '#FFFFFF' }}>目标：用六项优化把高光假色压下去、把暗部层次提上来、把肤色还回自然。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>智能媒体技术基础课程大作业 · 老照片上色</Text>
+    <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>04</Text>
+  </Box>
+</Slide>
